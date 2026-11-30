@@ -68,7 +68,7 @@ The same habit works at home too. Reviewing recurring payments is a common part 
 ## Common Questions
 
 **How do I know if subscription creep is hurting my e-commerce business?**
-Start by pulling every recurring charge under $100 from the last three months across every bank and credit card feed. If you can't name what at least one of them does, or who's using it, you likely have $200 to $600 a month in avoidable spend. Most sellers we review find at least two tools nobody's touched in over 90 days.
+Start by pulling the recurring charges from the last few months across your bank and credit card feeds. If you can't quickly name what a tool does or who's using it, that's a good sign it's worth a closer look. Your accounting team can help sort the list by vendor.
 
 **Should subscriptions be categorized as cash or accrual expenses?**
 Under cash-basis accounting, you record the charge when it hits your account. Under accrual, an annual subscription should be spread across the months it covers so a single renewal doesn't distort one month's margin. Businesses preparing for a bank loan or investor review typically need the accrual treatment to present accurate GAAP financials.
