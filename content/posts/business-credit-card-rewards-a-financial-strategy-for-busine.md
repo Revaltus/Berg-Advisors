@@ -3,7 +3,7 @@ title: "Business Credit Card Rewards: A Real Financial Strategy for E-Commerce O
 slug: business-credit-card-rewards-a-financial-strategy-for-busine
 date: 2026-09-22
 content_type: blog
-author: "Andrew C. Berg, CPA"
+author: "Berg Advisors"
 excerpt: "Business credit card rewards aren't just a perk. See how multi-channel e-commerce sellers can match card structure to real spending patterns, understand how rewards are commonly treated, and keep the books organized."
 image: business-owner-reviewing-credit-card-statement.jpg
 image_alt: "E-commerce business owner reviewing a credit card statement and spending categories at a desk"
