@@ -16,6 +16,9 @@ canonical_url: https://www.bergpartners.com/resources/insuring-where-it-counts-a
 schema_markup: "FAQPage"
 answer_block: "The right amount of insurance coverage is sized to three numbers: your personal net worth for umbrella limits, your peak inventory value for cargo and property coverage, and the strictest marketplace requirement you face, typically $1 million in product liability. Review the mix annually rather than buying policies reactively as vendors require them."
 ---
+
+*By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
+
 If you sell across Amazon, Shopify, Walmart, and eBay, you've probably bought insurance the same way you buy inventory: react to a problem, then patch it. A supplier asks for proof of product liability coverage before signing a new PO. A 3PL requires a certificate of insurance before they'll store your pallets. A landlord for your office space wants general liability limits you've never heard of. Each policy gets bought in isolation, and two years later you're paying for four overlapping coverages while your actual net worth, the business equity, the inventory sitting in a Kentucky warehouse, the personal assets you'd lose in a lawsuit, sits exposed in the one place nobody checked.
 
 Insurance isn't a checklist. It's a math problem. The real question isn't "what types of insurance should I have," it's "what dollar amount am I exposed to, and what's the cheapest way to transfer that risk off my balance sheet." Once you frame it that way, the coverage decisions get a lot clearer, and so does the waste.
