@@ -15,6 +15,7 @@ secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage de
 canonical_url: https://www.bergpartners.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "You can't deduct the value of your volunteer hours or professional services, but unreimbursed out-of-pocket costs like mileage (14 cents per mile), parking, supplies, and donated inventory at cost basis are often deductible if you itemize and keep proper records per IRS Publication 526."
+faq_block: [{"question":"Can I deduct the value of professional services I donate to a nonprofit?","answer":"Generally no. The IRS does not allow a deduction for the value of your time or professional services, however much you would normally bill. Actual out-of-pocket costs tied to providing that service, like materials or mileage, may be deductible. Your tax professional can confirm what applies to you."},{"question":"How does the charitable mileage rate work for volunteer driving?","answer":"The charitable mileage rate is set by law rather than adjusted each year like the business rate. You may also be able to use actual gas and oil costs instead, but not both methods for the same trip. Check current IRS guidance before filing."},{"question":"Do I need a receipt for every volunteer expense?","answer":"Keep a reliable record for every expense, such as a mileage log, receipt, or bank statement. Larger contributions typically also require a written acknowledgment from the organization before you file. IRS Publication 526 explains the standards, and your tax professional can confirm current thresholds."},{"question":"Can I deduct inventory I donate from my e-commerce business?","answer":"Often yes, generally based on the inventory's cost basis rather than its retail price. This is a common year-end consideration for sellers with slow-moving SKUs, and it works best when your books value inventory accurately, which is where accrual accounting helps."},{"question":"Do volunteer deductions help if I take the standard deduction?","answer":"Volunteer-related costs are itemized deductions, so they only reduce your taxes if your total itemized deductions exceed the standard deduction. If you usually take the standard deduction, it may be worth discussing how your charitable giving fits your overall tax plan."},{"question":"What records should I keep for volunteer expenses?","answer":"A simple running log works well: the date, organization, purpose of the trip, and miles driven. Save digital photos of receipts as you go. Recording details as they happen makes filing easier and supports your return if questions come up."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -76,3 +77,24 @@ For any single contribution under $250, a reliable record like a mileage log or 
 Generally yes, at the inventory's cost basis rather than its retail price. This is a common year-end move for sellers clearing slow-moving SKUs, but it needs to line up with how your books value that inventory, which is where accrual accounting matters.
 
 If you volunteer, sit on a nonprofit board, or you're weighing whether to donate excess inventory before year-end, [contact us](/contact-us) and we'll walk through what actually applies to your situation.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the value of professional services I donate to a nonprofit?**
+A: Generally no. The IRS does not allow a deduction for the value of your time or professional services, however much you would normally bill. Actual out-of-pocket costs tied to providing that service, like materials or mileage, may be deductible. Your tax professional can confirm what applies to you.
+
+**Q: How does the charitable mileage rate work for volunteer driving?**
+A: The charitable mileage rate is set by law rather than adjusted each year like the business rate. You may also be able to use actual gas and oil costs instead, but not both methods for the same trip. Check current IRS guidance before filing.
+
+**Q: Do I need a receipt for every volunteer expense?**
+A: Keep a reliable record for every expense, such as a mileage log, receipt, or bank statement. Larger contributions typically also require a written acknowledgment from the organization before you file. IRS Publication 526 explains the standards, and your tax professional can confirm current thresholds.
+
+**Q: Can I deduct inventory I donate from my e-commerce business?**
+A: Often yes, generally based on the inventory's cost basis rather than its retail price. This is a common year-end consideration for sellers with slow-moving SKUs, and it works best when your books value inventory accurately, which is where accrual accounting helps.
+
+**Q: Do volunteer deductions help if I take the standard deduction?**
+A: Volunteer-related costs are itemized deductions, so they only reduce your taxes if your total itemized deductions exceed the standard deduction. If you usually take the standard deduction, it may be worth discussing how your charitable giving fits your overall tax plan.
+
+**Q: What records should I keep for volunteer expenses?**
+A: A simple running log works well: the date, organization, purpose of the trip, and miles driven. Save digital photos of receipts as you go. Recording details as they happen makes filing easier and supports your return if questions come up.
