@@ -1,5 +1,5 @@
 ---
-title: "Lease vs. Buy a Car: A CPA's Framework for E-Commerce Owners"
+title: "Lease vs. Buy a Car: A CPA's Framework"
 slug: auto-leasing-vs-buying-which-makes-more-sense
 date: 2026-09-22
 content_type: blog
@@ -20,7 +20,7 @@ faq_block: [{"question":"Can I deduct my car lease payments if I use the vehicle
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
 
-If you're running a multi-channel e-commerce operation, at some point you need a vehicle you can count on: sourcing runs to a wholesale club, drop-offs at your 3PL, occasional local delivery when a marketplace glitch means you're hand-fulfilling an order yourself. The dealership will hand you two numbers, a lease payment and a loan payment, and tell you to pick whichever feels lighter. It's a natural place to start, but a fuller picture usually leads to a better decision.
+If you're running a multi-channel e-commerce operation, at some point you need a vehicle you can count on: sourcing runs to a wholesale club, drop-offs at your 3PL, occasional local delivery when a marketplace glitch means you're hand-fulfilling an order yourself. The dealership will hand you two numbers, a lease payment and a loan payment, and tell you to pick whichever feels lighter. It's a natural place to start, but a fuller picture usually leads to a better decision. The same questions come up for property management companies shuttling between properties and for family offices keeping business and personal vehicle use cleanly separate.
 
 The real question is what the vehicle does for your cash flow and your tax return over the next three to five years, not what it does to your budget this month. Our team encourages growing e-commerce owners to treat the vehicle decision like any other capital allocation call. Picture a hypothetical seller asking how it affects Q4 cash reserves and next year's tax bill, not just whether the payment fits this month's budget.
 
