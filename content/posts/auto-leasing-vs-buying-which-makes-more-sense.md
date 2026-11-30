@@ -69,6 +69,8 @@ Use this table as a starting point for questions before you talk to a salesperso
 
 Setting the tax angle aside, a helpful question is: how many miles will this vehicle put on in a year, and for what purpose? Imagine a hypothetical seller who occasionally drives to a UPS Store to ship overflow orders, compared with one running daily routes to several fulfillment partners. Their profiles look very different, and the lighter driver may lean toward leasing while the heavier driver may lean toward owning. Which deduction method fits depends on the full facts, so talk it through with your CPA.
 
+This question isn't unique to online sellers. Property management companies often have a vehicle moving between properties and job sites, and family offices need to keep business and personal vehicle use cleanly separated. In both cases, a good mileage log and an early conversation with our team make the lease-or-buy decision much easier.
+
 Weighing a purchase like this against your other capital priorities is the same discipline behind [balancing an investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it): every dollar committed to a car payment or a down payment is a dollar not available for inventory, ad spend, or a cash reserve. And if you're wondering whether a business asset qualifies for a deduction at all, the IRS rules can be quite specific, similar to the [narrow, specific rules around deducting a working dog](/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction) as a business expense. Vehicles have their own rules, but the same principle applies: deductions generally follow actual business use.
 
 ## Common Questions
