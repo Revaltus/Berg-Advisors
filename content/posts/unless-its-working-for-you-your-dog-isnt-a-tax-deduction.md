@@ -15,6 +15,7 @@ secondary_keywords: ["service animal tax deduction", "guard dog business expense
 canonical_url: https://www.bergpartners.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 schema_markup: "FAQPage"
 answer_block: "A dog may be tax-deductible only when it serves a documented business or medical purpose, such as guarding warehouse inventory or assisting with a diagnosed disability. General pet costs for a family dog, like food, vet bills, and grooming, typically don't qualify under IRS Publication 535, even if the dog appears occasionally in business marketing. A tax professional can confirm how the rules apply to your situation."
+faq_block: [{"question":"Can I deduct my dog if it appears in my Amazon or Shopify product photos?","answer":"Occasional appearances typically aren't enough. If the dog has a consistent, documented marketing role, you may be able to treat a reasonable portion of related costs as advertising under IRS Publication 535, but not the full cost of owning the dog. A tax professional can help you decide what's reasonable."},{"question":"Is a guard dog at my warehouse deductible?","answer":"It may be, if the dog is kept at the business location specifically for security and doesn't also live at your home. Costs that may qualify include food, veterinary care, and training while stationed there. Mixed personal and business use generally calls for an allocation."},{"question":"Does a service dog count as a business expense if I work from home?","answer":"Generally no. Service and guide dogs are typically treated as a medical expense under IRS Publication 502, reported on Schedule A and subject to IRS limits, regardless of where you work. The treatment follows the medical need, not your business address."},{"question":"What records support a dog-related deduction?","answer":"Keep a written statement of business purpose, receipts for food, vet care, and training, and a log or photos showing the dog's role at the business location. For medical expenses, keep documentation from the prescribing provider along with training records for the animal."},{"question":"Can a therapy or emotional support dog be deducted?","answer":"A dog that provides general comfort, without formal training tied to a diagnosed condition and a treatment plan from a licensed provider, may not qualify under Publication 502 or Publication 535. The comfort is real, but it isn't typically enough on its own to support a tax position."},{"question":"What about dog breeding or a brand mascot dog?","answer":"A genuine breeding operation with a profit motive, separate records, and reported income is generally treated like any other business activity, subject to hobby-loss rules. A mascot dog with a regular marketing role may support a portion of costs as advertising. Either way, documentation matters."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -89,3 +90,24 @@ Generally no. Service and guide dogs are typically treated as a medical expense 
 Keep a written statement of business purpose, receipts for food, vet care, and training, and a log or photos showing the dog's role at the business location. For medical deductions, keep documentation from the prescribing provider along with training records for the animal.
 
 This article is general information, not tax advice. If you're not sure which side of this line your situation falls on, or you want a second opinion before you claim it, tell us the specifics and we'll walk through it together. [Reach out through our contact page](/contact-us) and, if you're weighing this alongside your broader monthly accounting costs, our [pricing calculator](/pricing-calculator) can give you a ballpark before we talk.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct my dog if it appears in my Amazon or Shopify product photos?**
+A: Occasional appearances typically aren't enough. If the dog has a consistent, documented marketing role, you may be able to treat a reasonable portion of related costs as advertising under IRS Publication 535, but not the full cost of owning the dog. A tax professional can help you decide what's reasonable.
+
+**Q: Is a guard dog at my warehouse deductible?**
+A: It may be, if the dog is kept at the business location specifically for security and doesn't also live at your home. Costs that may qualify include food, veterinary care, and training while stationed there. Mixed personal and business use generally calls for an allocation.
+
+**Q: Does a service dog count as a business expense if I work from home?**
+A: Generally no. Service and guide dogs are typically treated as a medical expense under IRS Publication 502, reported on Schedule A and subject to IRS limits, regardless of where you work. The treatment follows the medical need, not your business address.
+
+**Q: What records support a dog-related deduction?**
+A: Keep a written statement of business purpose, receipts for food, vet care, and training, and a log or photos showing the dog's role at the business location. For medical expenses, keep documentation from the prescribing provider along with training records for the animal.
+
+**Q: Can a therapy or emotional support dog be deducted?**
+A: A dog that provides general comfort, without formal training tied to a diagnosed condition and a treatment plan from a licensed provider, may not qualify under Publication 502 or Publication 535. The comfort is real, but it isn't typically enough on its own to support a tax position.
+
+**Q: What about dog breeding or a brand mascot dog?**
+A: A genuine breeding operation with a profit motive, separate records, and reported income is generally treated like any other business activity, subject to hobby-loss rules. A mascot dog with a regular marketing role may support a portion of costs as advertising. Either way, documentation matters.
