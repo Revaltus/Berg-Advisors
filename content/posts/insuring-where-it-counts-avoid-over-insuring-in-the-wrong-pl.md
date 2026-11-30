@@ -15,6 +15,7 @@ secondary_keywords: ["types of insurance for financial protection", "business in
 canonical_url: https://www.bergpartners.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
 answer_block: "The right amount of insurance coverage is sized to three things: your personal net worth for umbrella-style protection, your peak inventory value for cargo and property coverage, and the strictest marketplace or vendor requirement you face. Review the mix annually with a licensed insurance professional rather than buying policies one vendor request at a time."
+faq_block: [{"question":"How much insurance coverage do I need as an e-commerce seller?","answer":"Coverage is usually sized to three things: your personal net worth (for umbrella-style protection), your peak inventory value across all storage locations (for cargo and property coverage), and the strictest marketplace or vendor requirement you face. Review the mix annually with a licensed insurance professional as your business changes."},{"question":"Does my LLC protect me if I don't carry enough insurance?","answer":"An LLC can separate personal and business liability, but that separation depends on maintaining formalities, keeping funds separate, and adequate capitalization. A claim that exceeds your liability limits may still create exposure. An umbrella policy is one way owners add a layer of protection, and an attorney or insurance professional can advise on your situation."},{"question":"Is business insurance tax deductible?","answer":"Business insurance premiums may be deductible as ordinary business expenses, as discussed in IRS Publication 535. Whether and how that applies depends on your entity and circumstances, so it's best to review it with your tax advisor as part of your annual planning."},{"question":"What is the biggest insurance gap for multi-channel sellers?","answer":"Inventory held in third-party warehouses or FBA is a common one. General liability policies often exclude inventory value, and 3PL contracts may limit reimbursement below replacement cost. Inland marine or contingent cargo coverage is one option to explore, based on your peak seasonal inventory value."},{"question":"What is an insurance needs analysis?","answer":"It's a structured review of what you're exposed to and what protection you have. It starts with your personal net worth, peak inventory value, and revenue by channel, then compares those with your current policies and contract requirements. A licensed insurance professional can recommend specific coverage."},{"question":"How often should I review my coverage?","answer":"Annually is a good rhythm, and also after major changes such as new sales channels, a new warehouse or 3PL, new products, or expansion into new states. Reviewing alongside your financial reports keeps your coverage aligned with the business you have today."},{"question":"Can Berg Advisors recommend specific insurance policies?","answer":"No. We're a CPA firm, not an insurance agency. Our team can help you organize the financial information that informs a coverage review, such as inventory values, revenue by channel, and entity structure, and then work alongside your licensed insurance professional."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -80,3 +81,27 @@ Yes. Premiums for general liability, product liability, cyber, and property cove
 Inventory sitting in third-party warehouses or FBA. Standard general liability policies typically exclude inventory value, and 3PL contracts usually cap reimbursement well below replacement cost. Inland marine or contingent cargo coverage closes that gap and should equal your peak seasonal inventory value, not your average.
 
 If your coverage was bought one vendor requirement at a time and hasn't been looked at since, a risk review tied to your actual net worth and inventory numbers is worth an hour of your time. [Get in touch](/contact-us) and we'll walk through where you're exposed and where you're paying for coverage you don't need.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much insurance coverage do I need as an e-commerce seller?**
+A: Coverage is usually sized to three things: your personal net worth (for umbrella-style protection), your peak inventory value across all storage locations (for cargo and property coverage), and the strictest marketplace or vendor requirement you face. Review the mix annually with a licensed insurance professional as your business changes.
+
+**Q: Does my LLC protect me if I don't carry enough insurance?**
+A: An LLC can separate personal and business liability, but that separation depends on maintaining formalities, keeping funds separate, and adequate capitalization. A claim that exceeds your liability limits may still create exposure. An umbrella policy is one way owners add a layer of protection, and an attorney or insurance professional can advise on your situation.
+
+**Q: Is business insurance tax deductible?**
+A: Business insurance premiums may be deductible as ordinary business expenses, as discussed in IRS Publication 535. Whether and how that applies depends on your entity and circumstances, so it's best to review it with your tax advisor as part of your annual planning.
+
+**Q: What is the biggest insurance gap for multi-channel sellers?**
+A: Inventory held in third-party warehouses or FBA is a common one. General liability policies often exclude inventory value, and 3PL contracts may limit reimbursement below replacement cost. Inland marine or contingent cargo coverage is one option to explore, based on your peak seasonal inventory value.
+
+**Q: What is an insurance needs analysis?**
+A: It's a structured review of what you're exposed to and what protection you have. It starts with your personal net worth, peak inventory value, and revenue by channel, then compares those with your current policies and contract requirements. A licensed insurance professional can recommend specific coverage.
+
+**Q: How often should I review my coverage?**
+A: Annually is a good rhythm, and also after major changes such as new sales channels, a new warehouse or 3PL, new products, or expansion into new states. Reviewing alongside your financial reports keeps your coverage aligned with the business you have today.
+
+**Q: Can Berg Advisors recommend specific insurance policies?**
+A: No. We're a CPA firm, not an insurance agency. Our team can help you organize the financial information that informs a coverage review, such as inventory values, revenue by channel, and entity structure, and then work alongside your licensed insurance professional.
