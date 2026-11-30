@@ -15,6 +15,7 @@ secondary_keywords: ["are credit card rewards taxable for businesses", "how to c
 canonical_url: https://www.bergpartners.com/resources/business-credit-card-rewards-a-financial-strategy-for-busine
 schema_markup: "FAQPage"
 answer_block: "Credit card rewards earned through business spending are generally treated as a rebate, not taxable income, but sign-up bonuses without a spending requirement can be taxable. The right card depends on matching bonus categories to your actual spend, whether that's inventory, advertising, or freight, and rewards should be coded as a reduction to expenses, not miscellaneous income."
+faq_block: [{"question":"Are business credit card rewards taxable?","answer":"Rewards earned through spending are generally treated as a rebate on the purchase rather than taxable income. Sign-up or referral bonuses paid without a spending requirement may be treated differently, so it's helpful to flag those for your tax advisor, who can confirm the right treatment for your situation."},{"question":"What's the best business credit card for a multi-channel e-commerce seller?","answer":"There's no single best card. It depends on whether your largest spend category is inventory, advertising, or freight. Review a few months of statements, group spend by category, and compare that to each card's bonus categories before applying, rather than choosing based on the sign-up offer alone."},{"question":"How do I reconcile credit card rewards in my bookkeeping?","answer":"A common approach is to record redeemed cash back as a reduction to the expense category where the spending occurred, or to cost of goods sold if it came from inventory purchases. Recording it as miscellaneous income can overstate revenue, so check the approach with your accounting team."},{"question":"Should I use points or cash back for my business?","answer":"Cash back is simpler to track and reconcile against expenses, which makes it a good default for many product-based businesses. Points can make sense if you travel for supplier visits or trade shows regularly. Program terms can change, so review them periodically."}]
 ---
 Picture a Shopify and Amazon seller who pays for inventory, freight, ad spend, and packaging on a business card every month. Over a year, those everyday purchases can add up to meaningful rewards. It makes sense to plan for them. Rewards touch your cash flow, your tax return, and your bookkeeping all at once, and as your business grows, the card that fit you early on may deserve a fresh look.
 
@@ -76,3 +77,18 @@ Code redeemed cash back as a contra-expense against the original spending catego
 Cash back is simpler to track and reconciles cleanly against expenses, which makes it the better default for most product-based businesses. Points make sense only if you travel for supplier visits or trade shows several times a year; otherwise, unused points lose value as programs get devalued.
 
 If your card strategy hasn't been reviewed since you added a new sales channel, or you'd like a second set of eyes on how rewards are recorded, [get in touch](/contact-us) and we'll walk through your spend categories, your current card mix, and what it should look like given where your business is headed.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Are business credit card rewards taxable?**
+A: Rewards earned through spending are generally treated as a rebate on the purchase rather than taxable income. Sign-up or referral bonuses paid without a spending requirement may be treated differently, so it's helpful to flag those for your tax advisor, who can confirm the right treatment for your situation.
+
+**Q: What's the best business credit card for a multi-channel e-commerce seller?**
+A: There's no single best card. It depends on whether your largest spend category is inventory, advertising, or freight. Review a few months of statements, group spend by category, and compare that to each card's bonus categories before applying, rather than choosing based on the sign-up offer alone.
+
+**Q: How do I reconcile credit card rewards in my bookkeeping?**
+A: A common approach is to record redeemed cash back as a reduction to the expense category where the spending occurred, or to cost of goods sold if it came from inventory purchases. Recording it as miscellaneous income can overstate revenue, so check the approach with your accounting team.
+
+**Q: Should I use points or cash back for my business?**
+A: Cash back is simpler to track and reconcile against expenses, which makes it a good default for many product-based businesses. Points can make sense if you travel for supplier visits or trade shows regularly. Program terms can change, so review them periodically.
