@@ -3,7 +3,7 @@ title: "Do the Math Behind Renting vs. Buying a Home"
 slug: do-the-math-behind-renting-vs-buying-a-home
 date: 2026-09-22
 content_type: blog
-author: "Andrew C. Berg, CPA"
+author: "Berg Advisors"
 excerpt: "For e-commerce sellers with seasonal income, buy-vs-rent isn't about market timing. It's a planning decision worth walking through with your own financial picture."
 image: couple-reviewing-home-finances-at-kitchen-table.jpg
 image_alt: "Couple reviewing home buying costs and financial documents at a kitchen table"
