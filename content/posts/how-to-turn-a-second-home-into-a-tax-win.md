@@ -15,6 +15,7 @@ secondary_keywords: ["second home vs investment property", "renting out a second
 canonical_url: https://www.bergpartners.com/resources/how-to-turn-a-second-home-into-a-tax-win
 schema_markup: "FAQPage"
 answer_block: "Under the IRS 14-day rule, rental income from a home rented 14 days or fewer per year is generally excluded from income. Rent it longer, and whether it's treated as a personal residence or an investment property depends on your personal-use days versus rental days, which affects how rental losses are treated."
+faq_block: [{"question":"What's the difference between a second home and an investment property for tax purposes?","answer":"Generally, a second home is one where personal use exceeds the greater of 14 days or a set percentage of the days rented, which limits deductible rental losses. An investment property has personal use below that threshold, which may allow fuller expense deductions and depreciation, while passive activity loss rules can apply if you're not materially participating."},{"question":"Do I owe taxes if I rent my vacation home for two weeks a year?","answer":"Generally no. Under the 14-day rule described in IRS Publication 527, rental income from a home rented 14 days or fewer in a calendar year is excluded from income and isn't reported. Individual situations vary, so it's wise to confirm how this applies to you."},{"question":"What happens once I rent the property more than 14 days?","answer":"Once rental use goes beyond 14 days, the income is reported on Schedule E. A second test then compares your personal-use days against the rental days to decide whether the property is treated as a personal residence with rental use or as a rental property."},{"question":"Can losses on a second home offset my e-commerce business income?","answer":"It depends on how the property is classified and how involved you are in managing it. Passive activity loss rules often limit how much rental loss can offset non-passive income such as Schedule C or S-corp profit in the current year, so it helps to review your facts with a CPA."},{"question":"Does buying a second home in another state affect my sales tax nexus?","answer":"Personal property ownership generally doesn't create sales tax nexus on its own, since nexus is driven by business activity such as inventory storage or employees. If you begin using the home for business purposes, that can change the picture, so it's a good topic to discuss with your CPA."},{"question":"Can a second home double as a business expense for my e-commerce company?","answer":"In general, personal use is treated as personal use even if some business activity also happens at the property. If the two overlap, keeping clear records of how the property is used helps support how it's reported."},{"question":"What should I track before buying a second home?","answer":"Start by estimating realistic personal-use days and intended rental days, and note whether you'll use a property manager or a platform like Airbnb or Vrbo. Also consider whether you may someday convert it to a primary residence and how mortgage interest may be allocated between Schedule A and Schedule E."},{"question":"When should I talk with a CPA about a second home?","answer":"Ideally before you buy and before the first booking goes out. Planning your usage pattern in advance gives you the most flexibility in how the property is classified. Our team is happy to talk through how a second home could fit alongside your e-commerce business."}]
 ---
 A lot of the e-commerce owners we work with built their business around flexibility. You can run Amazon and Shopify dashboards from a beach house in the Poconos or a cabin in the Adirondacks just as easily as from a desk in Newtown Square, so the idea of buying a second property has real appeal. The helpful thing to know up front is that, for second homes, the IRS looks at days. How many days you personally use the property, how many days you rent it out, and how those two numbers interact determines whether that second home functions as a tax shelter or turns into a full rental business with its own reporting rules.
 
@@ -76,3 +77,30 @@ Only if the property qualifies as a rental with personal use under the 14-day/10
 Not directly, sales tax nexus is driven by business activity like inventory storage or employees, not personal property ownership. But if you start using the home for business purposes, such as storing inventory, that can change your nexus picture and deserves a separate conversation with your CPA.
 
 If you're considering a second home and want to talk through how personal use and rental use could fit with your e-commerce business, [reach out to Berg Advisors](/contact-us) and our team will walk through it with you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What's the difference between a second home and an investment property for tax purposes?**
+A: Generally, a second home is one where personal use exceeds the greater of 14 days or a set percentage of the days rented, which limits deductible rental losses. An investment property has personal use below that threshold, which may allow fuller expense deductions and depreciation, while passive activity loss rules can apply if you're not materially participating.
+
+**Q: Do I owe taxes if I rent my vacation home for two weeks a year?**
+A: Generally no. Under the 14-day rule described in IRS Publication 527, rental income from a home rented 14 days or fewer in a calendar year is excluded from income and isn't reported. Individual situations vary, so it's wise to confirm how this applies to you.
+
+**Q: What happens once I rent the property more than 14 days?**
+A: Once rental use goes beyond 14 days, the income is reported on Schedule E. A second test then compares your personal-use days against the rental days to decide whether the property is treated as a personal residence with rental use or as a rental property.
+
+**Q: Can losses on a second home offset my e-commerce business income?**
+A: It depends on how the property is classified and how involved you are in managing it. Passive activity loss rules often limit how much rental loss can offset non-passive income such as Schedule C or S-corp profit in the current year, so it helps to review your facts with a CPA.
+
+**Q: Does buying a second home in another state affect my sales tax nexus?**
+A: Personal property ownership generally doesn't create sales tax nexus on its own, since nexus is driven by business activity such as inventory storage or employees. If you begin using the home for business purposes, that can change the picture, so it's a good topic to discuss with your CPA.
+
+**Q: Can a second home double as a business expense for my e-commerce company?**
+A: In general, personal use is treated as personal use even if some business activity also happens at the property. If the two overlap, keeping clear records of how the property is used helps support how it's reported.
+
+**Q: What should I track before buying a second home?**
+A: Start by estimating realistic personal-use days and intended rental days, and note whether you'll use a property manager or a platform like Airbnb or Vrbo. Also consider whether you may someday convert it to a primary residence and how mortgage interest may be allocated between Schedule A and Schedule E.
+
+**Q: When should I talk with a CPA about a second home?**
+A: Ideally before you buy and before the first booking goes out. Planning your usage pattern in advance gives you the most flexibility in how the property is classified. Our team is happy to talk through how a second home could fit alongside your e-commerce business.
