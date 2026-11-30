@@ -16,6 +16,9 @@ canonical_url: https://www.bergpartners.com/resources/take-back-control-of-subsc
 schema_markup: "FAQPage"
 answer_block: "Subscription creep is the gradual accumulation of unused or forgotten recurring charges, and for multi-channel e-commerce sellers running repricers, marketing platforms, and inventory tools across Amazon, Shopify, and other channels, it can quietly cost thousands per year. Fixing it takes a monthly flag on new recurring vendors plus a quarterly review where each tool needs a named owner and a clear reason to keep running."
 ---
+
+*By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
+
 Open your business credit card statement and count every recurring charge under $50. Most multi-channel sellers we talk with stop counting somewhere around 15, then admit they don't recognize three or four of the vendor names. That's subscription creep, and if you're running storefronts across Amazon, Shopify, eBay, Etsy, and Walmart at once, it compounds faster than almost any other line item in your budget. A $19 repricer here, a $49 review-management app there, an annual renewal you forgot was even active. None of it feels like a real expense in the moment. All of it shows up in your P&L whether you tracked it or not.
 
 The habit of treating subscriptions as background noise instead of a budget category is exactly what lets creep take hold. Cutting monthly expenses starts with seeing them clearly, and for e-commerce operators, that visibility problem is bigger than it looks.
