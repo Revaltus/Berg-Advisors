@@ -15,6 +15,7 @@ secondary_keywords: ["business owner burnout", "entrepreneur mental health", "wo
 canonical_url: https://www.bergpartners.com/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of
 schema_markup: "FAQPage"
 answer_block: "Self-care for business owners supports sound financial decisions. Decision fatigue can make tasks like pricing or tracking sales tax deadlines harder, so rest, delegated systems, and proactive planning with your accounting team help protect your judgment."
+faq_block: [{"question":"Can burnout affect a business's financial decisions?","answer":"It can. Decision fatigue may make routine items like reorder points, sales tax deadlines, or pricing harder to keep up with, and small items can add up over time. Every business is different, so a CPA can review your specific situation."},{"question":"What does a realistic self-care routine look like for a seasonal e-commerce owner?","answer":"It starts with protecting rest and time off, even during Q4, and moving repetitive financial tasks like reconciliation and reporting off your plate before peak season. The goal isn't necessarily fewer hours worked. It's spending more of your hours on work that needs your judgment."},{"question":"How can outsourcing bookkeeping help reduce burnout?","answer":"Matching Amazon, Shopify, and Etsy deposits by hand takes time that could go to rest, planning, or running the business. Handing reconciliation to a bookkeeping team on a fixed monthly fee removes a recurring task and gives you a clear, current view of your books."},{"question":"When should an owner get financial help, before or after a busy season?","answer":"Earlier is usually easier. Setting up quarterly advisory calls and a clear financial plan ahead of your busy season means more decisions can be made calmly, with time to think them through."}]
 ---
 
 
@@ -68,3 +69,18 @@ The same logic applies outside e-commerce. A property management company jugglin
 **When should an owner get financial help, before or after burnout hits**?Before. Once exhaustion sets in, the decisions that need the most clarity, like inventory reorders and sales tax remittance, get made with the least. Setting up quarterly advisory calls and a clear financial plan ahead of your busy season means fewer decisions get made under pressure in the first place.
 
 If your business has grown past the point where you can carry every financial decision alone, [get in touch](/contact-us) and we'll build a plan that protects both your margins and your ability to keep making good calls next quarter.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can burnout affect a business's financial decisions?**
+A: It can. Decision fatigue may make routine items like reorder points, sales tax deadlines, or pricing harder to keep up with, and small items can add up over time. Every business is different, so a CPA can review your specific situation.
+
+**Q: What does a realistic self-care routine look like for a seasonal e-commerce owner?**
+A: It starts with protecting rest and time off, even during Q4, and moving repetitive financial tasks like reconciliation and reporting off your plate before peak season. The goal isn't necessarily fewer hours worked. It's spending more of your hours on work that needs your judgment.
+
+**Q: How can outsourcing bookkeeping help reduce burnout?**
+A: Matching Amazon, Shopify, and Etsy deposits by hand takes time that could go to rest, planning, or running the business. Handing reconciliation to a bookkeeping team on a fixed monthly fee removes a recurring task and gives you a clear, current view of your books.
+
+**Q: When should an owner get financial help, before or after a busy season?**
+A: Earlier is usually easier. Setting up quarterly advisory calls and a clear financial plan ahead of your busy season means more decisions can be made calmly, with time to think them through.
