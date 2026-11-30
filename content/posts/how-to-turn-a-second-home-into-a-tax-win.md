@@ -51,7 +51,7 @@ A calendar isn't optional here. If you're seriously considering a second home, s
 - Do you plan to ever convert the home to a primary residence, which changes the depreciation recapture picture
 - How will the mortgage interest deduction split between Schedule A and Schedule E based on rental percentage
 
-If your e-commerce business already has multi-state sales tax nexus exposure, a second home in another state can add a wrinkle too, particularly if you start treating it as a business location for inventory storage or fulfillment. That's a separate conversation, but it's one Andrew Berg, CPA, walks through regularly with growing sellers who are expanding physical footprint alongside their online one.
+If your e-commerce business already has multi-state sales tax nexus exposure, a second home in another state can add a wrinkle too, particularly if you start treating it as a business location for inventory storage or fulfillment. That's a separate conversation, and it's one our team is glad to walk through with growing sellers who are expanding their physical footprint alongside their online one.
 
 Buying real estate while your business income fluctuates seasonally is a lot like the [lease vs. buy decision on a vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense-2): the right answer depends on cash flow timing, not just the sticker price. And if you're already running the numbers on [renting versus buying your primary home](/resources/do-the-math-behind-renting-vs-buying-a-home), a second property adds a layer of tax complexity worth modeling before you get emotionally attached to a listing.
 
