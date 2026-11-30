@@ -16,6 +16,9 @@ canonical_url: https://www.bergpartners.com/resources/your-time-is-priceless-but
 schema_markup: "FAQPage"
 answer_block: "You can't deduct the value of your volunteer hours or professional services, but unreimbursed out-of-pocket costs like mileage (14 cents per mile), parking, supplies, and donated inventory at cost basis are often deductible if you itemize and keep proper records per IRS Publication 526."
 ---
+
+*By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
+
 A lot of the e-commerce sellers we work with sit on nonprofit boards, run donation drives through their storefronts, or spend a Saturday a month [volunteering at a local food bank](/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c-2) in Delaware County. Come tax season, almost all of them ask the same question: can I deduct my time? The answer is no, and it surprises people every year. What does count is often bigger than they realize, and most of it goes untracked because nobody told them the rules.
 
 The IRS treats your labor as worthless for tax purposes, no matter what your hourly rate would be if you billed for it. A graphic designer who spends 20 hours redesigning a nonprofit's logo can't deduct a dollar of that time, even at a market rate of $150 an hour. But the mileage she drove to meetings, the printer ink she bought for flyers, and the parking she paid downtown are often fully deductible. That gap between what people assume and what's actually true is where most of the missed deductions live.
