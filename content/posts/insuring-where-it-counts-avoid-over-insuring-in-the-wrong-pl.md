@@ -69,18 +69,18 @@ Our team can support this kind of annual review from the financial side, alongsi
 ## Common Questions
 
 **How much insurance coverage do I actually need as an e-commerce seller?**
-Size your coverage to three numbers: your personal net worth (for umbrella limits), your peak inventory value across all storage locations (for cargo and property coverage), and the strictest marketplace requirement you're subject to, usually $1 million in product liability for Amazon sellers in higher-risk categories. Review the mix annually as revenue changes.
+Size your coverage to three numbers: your personal net worth (for umbrella limits), your peak inventory value across all storage locations (for cargo and property coverage), and the strictest marketplace requirement you're subject to. Review the mix annually with a licensed insurance professional as your business changes.
 
 **Does my LLC protect me if I don't carry enough insurance?**
-An LLC limits personal liability only if you maintain corporate formalities and adequate capitalization. Commingled funds, undercapitalized entities, or a lawsuit that exceeds your liability limits can expose personal assets despite the LLC structure. An umbrella policy is the backstop that keeps a large claim from reaching your house or savings.
+An LLC can separate personal and business liability, but that depends on maintaining formalities and adequate capitalization. A claim that exceeds your liability limits may still create exposure. An umbrella policy is one way owners add a layer of protection.
 
 **Is business insurance tax deductible?**
-Yes. Premiums for general liability, product liability, cyber, and property coverage are generally deductible as ordinary business expenses under [IRS Publication 535](https://www.irs.gov/publications/p535), which changes the real cost comparison to after-tax dollars against your quantified exposure.
+Business insurance premiums may be deductible as ordinary business expenses (see [IRS Publication 535](https://www.irs.gov/publications/p535)). How that applies depends on your entity and circumstances, so check with your tax advisor.
 
 **What's the biggest insurance gap for multi-channel sellers specifically?**
-Inventory sitting in third-party warehouses or FBA. Standard general liability policies typically exclude inventory value, and 3PL contracts usually cap reimbursement well below replacement cost. Inland marine or contingent cargo coverage closes that gap and should equal your peak seasonal inventory value, not your average.
+Inventory held in third-party warehouses or FBA is a common one. General liability policies often exclude inventory value, and 3PL contracts may limit reimbursement below replacement cost. Inland marine or contingent cargo coverage is one option to explore, based on your peak seasonal inventory value.
 
-If your coverage was bought one vendor requirement at a time and hasn't been looked at since, a risk review tied to your actual net worth and inventory numbers is worth an hour of your time. [Get in touch](/contact-us) and we'll walk through where you're exposed and where you're paying for coverage you don't need.
+If your coverage was bought one vendor requirement at a time and hasn't been looked at since, a risk review tied to your actual net worth and inventory numbers is worth an hour of your time. [Get in touch](/contact-us) and our team will help you organize the financial details that inform a conversation with your insurance professional.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
