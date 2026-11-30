@@ -15,6 +15,7 @@ secondary_keywords: ["cost of buying vs renting a home", "is renting better than
 canonical_url: https://www.bergpartners.com/resources/do-the-math-behind-renting-vs-buying-a-home
 schema_markup: "FAQPage"
 answer_block: "Whether buying beats renting depends on your total monthly carrying costs versus rent, what your down payment could do if invested elsewhere, and how long you plan to stay. For business owners with seasonal e-commerce income, the decision comes down to time horizon and income stability, not market timing. Your own advisors can help you model your specific situation."
+faq_block: [{"question":"Is renting better than buying, financially?","answer":"It depends on how long you plan to stay and what your freed-up capital could do elsewhere. Buying often carries a higher monthly cost plus the opportunity cost of a down payment. With a shorter time horizon or uneven income, renting can make sense, though it builds no equity. A personalized review can clarify the tradeoffs."},{"question":"How much income history do lenders look at for e-commerce owners?","answer":"Requirements vary by lender, but many review an average of net business income across a couple of years of tax returns. Organized, accrual-based financials can help a lender understand your business more easily. It's worth asking lenders early what documentation they'll want."},{"question":"Should I use business profits for a down payment or reinvest in the business?","answer":"Treat both as capital allocation questions. Consider what reinvesting in inventory or advertising could do for your business compared with the stability and equity of owning a home. The right answer depends on your growth stage, goals, and comfort with risk, so talk it through with your advisors."},{"question":"Does the mortgage interest deduction change the math?","answer":"It can, but not for everyone. Itemizing only helps when your total itemized deductions exceed the standard deduction, which increased under the 2017 tax law. Review IRS Topic No. 505 and speak with your tax professional about your own filing situation before treating it as a deciding factor."},{"question":"What costs should I compare when weighing buying against renting?","answer":"Look beyond the mortgage payment. Compare rent or mortgage, property tax, insurance, maintenance, and upfront cash such as a deposit or down payment and closing costs. Also weigh the opportunity cost of that upfront cash and how a fixed monthly payment fits your seasonal revenue."},{"question":"How does seasonal e-commerce revenue affect a home purchase decision?","answer":"Revenue from multiple channels often arrives unevenly, while a mortgage is due every month. Thinking through slower seasons, cash reserves, and your reliance on credit lines before buying helps you plan for stability. Our team can help you review your cash flow patterns."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -84,3 +85,24 @@ Run both as return-on-capital questions. If reinvesting in inventory or ad spend
 Usually not as much as people expect. Since the standard deduction nearly doubled in 2017, many homeowners no longer benefit from itemizing mortgage interest unless their state, local, and other deductions push them past that threshold. Check [IRS Topic No. 505](https://www.irs.gov/taxtopics/tc505) and run your specific numbers before counting it as a deciding factor.
 
 Buy-vs-rent is a personal decision, and it helps to have a thoughtful partner when your income runs through several sales channels with different payout timing. This article is general education, not financial, tax, or lending advice. If you'd like to talk through how a home purchase could fit with your seasonal cash flow, [get in touch with Berg Advisors](/contact-us) and our team will be glad to help.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is renting better than buying, financially?**
+A: It depends on how long you plan to stay and what your freed-up capital could do elsewhere. Buying often carries a higher monthly cost plus the opportunity cost of a down payment. With a shorter time horizon or uneven income, renting can make sense, though it builds no equity. A personalized review can clarify the tradeoffs.
+
+**Q: How much income history do lenders look at for e-commerce owners?**
+A: Requirements vary by lender, but many review an average of net business income across a couple of years of tax returns. Organized, accrual-based financials can help a lender understand your business more easily. It's worth asking lenders early what documentation they'll want.
+
+**Q: Should I use business profits for a down payment or reinvest in the business?**
+A: Treat both as capital allocation questions. Consider what reinvesting in inventory or advertising could do for your business compared with the stability and equity of owning a home. The right answer depends on your growth stage, goals, and comfort with risk, so talk it through with your advisors.
+
+**Q: Does the mortgage interest deduction change the math?**
+A: It can, but not for everyone. Itemizing only helps when your total itemized deductions exceed the standard deduction, which increased under the 2017 tax law. Review IRS Topic No. 505 and speak with your tax professional about your own filing situation before treating it as a deciding factor.
+
+**Q: What costs should I compare when weighing buying against renting?**
+A: Look beyond the mortgage payment. Compare rent or mortgage, property tax, insurance, maintenance, and upfront cash such as a deposit or down payment and closing costs. Also weigh the opportunity cost of that upfront cash and how a fixed monthly payment fits your seasonal revenue.
+
+**Q: How does seasonal e-commerce revenue affect a home purchase decision?**
+A: Revenue from multiple channels often arrives unevenly, while a mortgage is due every month. Thinking through slower seasons, cash reserves, and your reliance on credit lines before buying helps you plan for stability. Our team can help you review your cash flow patterns.
