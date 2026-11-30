@@ -15,6 +15,7 @@ secondary_keywords: ["car leasing tax deductions", "Section 179 vehicle deductio
 canonical_url: https://www.bergpartners.com/resources/auto-leasing-vs-buying-which-makes-more-sense
 schema_markup: "BlogPosting"
 answer_block: "For many e-commerce business owners, leasing may preserve cash flow when mileage is modest, while buying may make sense for high-mileage use, heavier vehicles that could be eligible for Section 179, or when you need the asset on your balance sheet. The right call depends on your mileage pattern, tax situation, and how seasonal your revenue is."
+faq_block: [{"question":"Can I deduct my car lease payments if I use the vehicle for my e-commerce business?","answer":"Generally, only the business-use portion of lease payments may be deductible. If a vehicle is used for sourcing runs, deliveries, and shipping as well as personal errands, only the business share is typically considered. Keeping a mileage log is a good habit, since the IRS expects documentation. Your CPA can confirm what applies to you."},{"question":"How does Section 179 apply to vans and heavier SUVs?","answer":"Heavier vehicles can be eligible for a higher first-year deduction than lighter passenger cars, which are subject to luxury auto limits. The weight thresholds and dollar caps adjust periodically, so review the current rules in IRS Publication 946 and confirm eligibility with your CPA before you buy."},{"question":"Does leasing or buying help more with cash flow during Q4 inventory season?","answer":"Leasing often requires less cash upfront, since you're not covering a large down payment or the full purchase price. For a seller investing heavily in inventory ahead of Black Friday and Cyber Monday, that can ease reserves. Buying may still fit better in other situations, so it helps to compare both."},{"question":"Should I use the standard mileage rate or actual expenses for my business vehicle?","answer":"The better method can differ based on vehicle cost, financing, and how much you drive. Running both calculations side by side with your CPA is a practical way to see which fits your situation, and it's worth revisiting if your business or vehicle changes."},{"question":"How do mileage caps affect a business vehicle lease?","answer":"Many leases include an annual mileage cap with a per-mile charge for overages. Businesses with frequent sourcing runs, 3PL drop-offs, or trade show travel may approach that cap sooner than expected. Buying doesn't carry a mileage cap, so estimate your likely annual driving before choosing."},{"question":"Can your team help me decide whether to lease or buy a business vehicle?","answer":"Yes. Our team can walk through how a lease or purchase fits alongside your books, cash flow, and tax planning. This article is general information, not tax or financial advice, so we'd review your specific situation together before you sign a dealership contract."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -85,3 +86,24 @@ Leasing typically preserves more cash upfront, since you're not covering a down 
 It depends on your vehicle cost, financing structure, and mileage volume. The better method can differ based on vehicle cost, financing, and how much you drive. Running both calculations side by side with your CPA is the best way to see which fits your situation.
 
 Lease-vs-buy decisions rarely stay simple once inventory financing, sales tax nexus in new states, and Q4 cash flow all enter the picture at the same time. If you want a CPA to run the actual numbers against your books before you sign a dealership contract, [reach out to Berg Advisors](/contact-us) and we'll walk through it together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct my car lease payments if I use the vehicle for my e-commerce business?**
+A: Generally, only the business-use portion of lease payments may be deductible. If a vehicle is used for sourcing runs, deliveries, and shipping as well as personal errands, only the business share is typically considered. Keeping a mileage log is a good habit, since the IRS expects documentation. Your CPA can confirm what applies to you.
+
+**Q: How does Section 179 apply to vans and heavier SUVs?**
+A: Heavier vehicles can be eligible for a higher first-year deduction than lighter passenger cars, which are subject to luxury auto limits. The weight thresholds and dollar caps adjust periodically, so review the current rules in IRS Publication 946 and confirm eligibility with your CPA before you buy.
+
+**Q: Does leasing or buying help more with cash flow during Q4 inventory season?**
+A: Leasing often requires less cash upfront, since you're not covering a large down payment or the full purchase price. For a seller investing heavily in inventory ahead of Black Friday and Cyber Monday, that can ease reserves. Buying may still fit better in other situations, so it helps to compare both.
+
+**Q: Should I use the standard mileage rate or actual expenses for my business vehicle?**
+A: The better method can differ based on vehicle cost, financing, and how much you drive. Running both calculations side by side with your CPA is a practical way to see which fits your situation, and it's worth revisiting if your business or vehicle changes.
+
+**Q: How do mileage caps affect a business vehicle lease?**
+A: Many leases include an annual mileage cap with a per-mile charge for overages. Businesses with frequent sourcing runs, 3PL drop-offs, or trade show travel may approach that cap sooner than expected. Buying doesn't carry a mileage cap, so estimate your likely annual driving before choosing.
+
+**Q: Can your team help me decide whether to lease or buy a business vehicle?**
+A: Yes. Our team can walk through how a lease or purchase fits alongside your books, cash flow, and tax planning. This article is general information, not tax or financial advice, so we'd review your specific situation together before you sign a dealership contract.
