@@ -15,6 +15,7 @@ secondary_keywords: ["managing subscription costs", "recurring expenses budget",
 canonical_url: https://www.bergpartners.com/resources/take-back-control-of-subscription-creep
 schema_markup: "FAQPage"
 answer_block: "Subscription creep is the gradual accumulation of unused or forgotten recurring charges, and for multi-channel e-commerce sellers running repricers, marketing platforms, and inventory tools across Amazon, Shopify, and other channels, it can quietly erode margin. A helpful approach is a monthly flag on new recurring vendors plus a quarterly review where each tool has a named owner and a clear reason to keep running."
+faq_block: [{"question":"What is subscription creep?","answer":"Subscription creep is the gradual buildup of recurring charges that no longer get much attention. For multi-channel e-commerce sellers, it often shows up as repricers, marketing platforms, and inventory tools added over time across Amazon, Shopify, and other channels. A simple review habit keeps those charges visible and intentional."},{"question":"How do I know if subscription creep is affecting my e-commerce business?","answer":"Pull the recurring charges from your bank and credit card feeds for the last few months. If you can't quickly name what a tool does or who uses it, that's a good sign it's worth a closer look. Your accounting team can help sort the list by vendor."},{"question":"Should subscriptions be recorded on a cash or accrual basis?","answer":"Under cash-basis accounting, you record the charge when it hits your account. Under accrual, an annual subscription is typically spread across the months it covers. Businesses preparing GAAP financials for a lender or investor often use accrual. Your CPA can advise on the right approach for your situation."},{"question":"How often should I review my software subscriptions?","answer":"A common rhythm is to flag new recurring charges each month as part of your bookkeeping close and do a fuller review each quarter. Businesses that add and drop tools around product launches or busy seasons may want to check in right after those periods."},{"question":"Can a bookkeeper catch subscription creep, or do I have to review it myself?","answer":"A bookkeeper who categorizes your transactions each month can spot new recurring vendors as they appear. Deciding whether a tool still earns its place usually benefits from input from whoever uses it day to day, so the two steps work well together."},{"question":"How can I assign ownership for each subscription?","answer":"List each recurring charge and name the person or team who uses it. Then ask that owner what would change if the tool were canceled. Clear ownership makes quarterly reviews faster and helps your team make confident keep, downgrade, or cancel decisions."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -79,3 +80,24 @@ Flag new charges monthly as part of your bookkeeping close, and do a full review
 A bookkeeper who's actively categorizing your transactions each month will spot new recurring vendors as they appear, which is most of the battle. Deciding whether a tool still earns its cost usually requires input from whoever uses it day to day, so the two steps work best together.
 
 If your books haven't had a real subscription review in the last year, it's worth a conversation before your next renewal cycle hits. [Contact us](/contact-us) and we'll walk through what's actually running through your accounts and what it's costing you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is subscription creep?**
+A: Subscription creep is the gradual buildup of recurring charges that no longer get much attention. For multi-channel e-commerce sellers, it often shows up as repricers, marketing platforms, and inventory tools added over time across Amazon, Shopify, and other channels. A simple review habit keeps those charges visible and intentional.
+
+**Q: How do I know if subscription creep is affecting my e-commerce business?**
+A: Pull the recurring charges from your bank and credit card feeds for the last few months. If you can't quickly name what a tool does or who uses it, that's a good sign it's worth a closer look. Your accounting team can help sort the list by vendor.
+
+**Q: Should subscriptions be recorded on a cash or accrual basis?**
+A: Under cash-basis accounting, you record the charge when it hits your account. Under accrual, an annual subscription is typically spread across the months it covers. Businesses preparing GAAP financials for a lender or investor often use accrual. Your CPA can advise on the right approach for your situation.
+
+**Q: How often should I review my software subscriptions?**
+A: A common rhythm is to flag new recurring charges each month as part of your bookkeeping close and do a fuller review each quarter. Businesses that add and drop tools around product launches or busy seasons may want to check in right after those periods.
+
+**Q: Can a bookkeeper catch subscription creep, or do I have to review it myself?**
+A: A bookkeeper who categorizes your transactions each month can spot new recurring vendors as they appear. Deciding whether a tool still earns its place usually benefits from input from whoever uses it day to day, so the two steps work well together.
+
+**Q: How can I assign ownership for each subscription?**
+A: List each recurring charge and name the person or team who uses it. Then ask that owner what would change if the tool were canceled. Clear ownership makes quarterly reviews faster and helps your team make confident keep, downgrade, or cancel decisions.
