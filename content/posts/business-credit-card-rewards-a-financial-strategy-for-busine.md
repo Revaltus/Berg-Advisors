@@ -14,7 +14,7 @@ target_keyword: "business credit card rewards strategy"
 secondary_keywords: ["are credit card rewards taxable for businesses", "how to choose a business credit card", "best business credit card for small business taxes", "maximize business credit card points", "business credit card rewards strategy for multi-channel e-commerce"]
 canonical_url: https://www.bergpartners.com/resources/business-credit-card-rewards-a-financial-strategy-for-busine
 schema_markup: "FAQPage"
-answer_block: "Credit card rewards earned through business spending are generally treated as a rebate, not taxable income, but sign-up bonuses without a spending requirement can be taxable. The right card depends on matching bonus categories to your actual spend, whether that's inventory, advertising, or freight, and rewards should be coded as a reduction to expenses, not miscellaneous income."
+answer_block: "Credit card rewards earned through business spending are generally treated as a rebate, not taxable income, but sign-up bonuses without a spending requirement can be taxable. The right card depends on matching bonus categories to your actual spend, whether that's inventory, advertising, or freight, and rewards are often recorded as a reduction to expenses rather than miscellaneous income. Confirm treatment with your tax advisor."
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
