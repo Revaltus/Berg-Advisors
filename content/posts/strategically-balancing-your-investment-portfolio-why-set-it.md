@@ -16,6 +16,9 @@ canonical_url: https://www.bergpartners.com/resources/strategically-balancing-yo
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio requires periodic rebalancing, not a one-time setup, because market drift and business concentration risk change your actual exposure over time. For e-commerce owners, this means coordinating allocation reviews with tax planning and factoring in how much net worth is already tied up in the business itself."
 ---
+
+*By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
+
 You built a seven-figure e-commerce business by watching numbers closely: ad spend by channel, contribution margin by SKU, inventory turns before Q4. Then the money hits your personal or business investment account, and something strange happens. It goes into a target-date fund or a handful of tech stocks a friend mentioned, and it sits there. Untouched. For years.
 
 That's the gap we see constantly with multi-channel sellers here in Newtown Square and across the country: obsessive attention to operating numbers, and almost none to the portfolio sitting behind them. Amazon, Shopify, and Walmart payouts get reinvested into inventory or parked in a brokerage account nobody revisits. Meanwhile the market drifts, your risk tolerance changes as the business grows, and the allocation you picked three years ago no longer matches the person or the balance sheet you have today.
