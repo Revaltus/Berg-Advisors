@@ -15,6 +15,7 @@ secondary_keywords: ["long-term care insurance vs self-funding", "veterans aid a
 canonical_url: https://www.bergpartners.com/resources/long-term-care-how-you-can-financially-prepare-for-the-expen
 schema_markup: "FAQPage"
 answer_block: "Long-term care planning costs typically run $10,000 to $12,000 a month for a private nursing home room, and funding options include long-term care insurance purchased before age 65, self-funding through dedicated savings, and the VA Aid and Attendance benefit for eligible veterans and surviving spouses. Most families combine two or more of these approaches rather than relying on a single source."
+faq_block: [{"question":"Is long-term care insurance worth considering later in life?","answer":"It can be, but premiums generally rise with age, and existing health conditions can lead to denial or exclusions. Many people start exploring coverage earlier rather than later. If insurance isn't available or affordable, self-funding or a hybrid life insurance policy with a long-term care rider may be worth discussing with an insurance professional."},{"question":"Can Medicaid pay for nursing home care?","answer":"Medicaid can help with nursing home care, but eligibility depends on income, assets, and state rules, including look-back periods for asset transfers. Families who want to plan for potential eligibility generally benefit from starting early and working with an elder law attorney who knows the rules in their state."},{"question":"What's the difference between VA Aid and Attendance and the standard VA pension?","answer":"The standard VA pension is a base monthly benefit for eligible wartime veterans with limited income. Aid and Attendance adds an increased amount for veterans or surviving spouses who need help with daily activities or are housebound, and it can be applied toward care costs. Eligibility rules apply."},{"question":"Should my long-term care reserve be separate from my business emergency fund?","answer":"Many owners find it helpful. Business working capital needs to stay available for inventory, payroll, and platform fee timing, and mixing it with a personal care reserve can create pressure to draw on one for the other. Separate accounts with separate goals help protect both the business and the family."},{"question":"Does Medicare cover long-term care?","answer":"Medicare does not cover custodial long-term care. It covers limited short-term rehab after a qualifying hospital stay. Because coverage details can change, it's wise to confirm what your plan includes and plan separate funding for ongoing care needs."},{"question":"Can long-term care costs be tax deductible?","answer":"Some long-term care costs may qualify as medical expenses under IRS Publication 502, subject to the applicable threshold and your individual circumstances. A tax professional can review how this fits alongside your other itemized deductions."}]
 ---
 
 By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide
@@ -68,3 +69,24 @@ Berg Advisors bills a fixed monthly fee rather than by the hour, which matters h
 ## Common Questions
 
 If a parent's health has changed recently, or you're trying to figure out how a future care expense fits into your business and personal balance sheet, [get in touch](/contact-us) and our team will walk through your options with you. This article is general information, not personalized tax, legal, or investment advice.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is long-term care insurance worth considering later in life?**
+A: It can be, but premiums generally rise with age, and existing health conditions can lead to denial or exclusions. Many people start exploring coverage earlier rather than later. If insurance isn't available or affordable, self-funding or a hybrid life insurance policy with a long-term care rider may be worth discussing with an insurance professional.
+
+**Q: Can Medicaid pay for nursing home care?**
+A: Medicaid can help with nursing home care, but eligibility depends on income, assets, and state rules, including look-back periods for asset transfers. Families who want to plan for potential eligibility generally benefit from starting early and working with an elder law attorney who knows the rules in their state.
+
+**Q: What's the difference between VA Aid and Attendance and the standard VA pension?**
+A: The standard VA pension is a base monthly benefit for eligible wartime veterans with limited income. Aid and Attendance adds an increased amount for veterans or surviving spouses who need help with daily activities or are housebound, and it can be applied toward care costs. Eligibility rules apply.
+
+**Q: Should my long-term care reserve be separate from my business emergency fund?**
+A: Many owners find it helpful. Business working capital needs to stay available for inventory, payroll, and platform fee timing, and mixing it with a personal care reserve can create pressure to draw on one for the other. Separate accounts with separate goals help protect both the business and the family.
+
+**Q: Does Medicare cover long-term care?**
+A: Medicare does not cover custodial long-term care. It covers limited short-term rehab after a qualifying hospital stay. Because coverage details can change, it's wise to confirm what your plan includes and plan separate funding for ongoing care needs.
+
+**Q: Can long-term care costs be tax deductible?**
+A: Some long-term care costs may qualify as medical expenses under IRS Publication 502, subject to the applicable threshold and your individual circumstances. A tax professional can review how this fits alongside your other itemized deductions.
