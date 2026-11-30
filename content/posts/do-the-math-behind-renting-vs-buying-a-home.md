@@ -72,17 +72,17 @@ If you'd rather see this framework applied to a smaller, faster decision first, 
 
 ## Common Questions
 
-**Is renting actually better than buying, financially?**
-It depends on how long you'll stay and what the freed-up capital does elsewhere. In the Newtown Square scenario above, buying costs about $1,870 more per month plus the opportunity cost on a $130,000 down payment. If you'd stay under five years or your income is uneven quarter to quarter, renting often wins on pure numbers, though it builds no equity.
+**Is renting better than buying, financially?**
+It depends on how long you plan to stay and what your freed-up capital could do elsewhere. Buying often carries a higher monthly cost plus the opportunity cost of a down payment. With a shorter time horizon or uneven income, renting can make sense, though it builds no equity.
 
-**How much e-commerce income history do lenders want to see?**
-Most conventional lenders average two years of net income from your tax returns, so a strong current year doesn't fully offset a weaker prior one. Clean, accrual-adjusted financials help lenders trust your numbers faster and can support a more accurate approval amount than raw platform payout reports.
+**How much income history do lenders look at for e-commerce owners?**
+Requirements vary by lender, but many review an average of net business income across a couple of years of tax returns. Organized, accrual-based financials can help a lender understand your business more easily.
 
 **Should I use profits for a down payment or reinvest in the business?**
-Run both as return-on-capital questions. If reinvesting in inventory or ad spend reliably returns more than 7-8% annually, that capital may work harder in the business than as home equity. If your growth has plateaued or you want diversification outside the business, a down payment starts to make more sense.
+Treat both as capital allocation questions. Consider what reinvesting in inventory or advertising could do for your business compared with the stability and equity of owning a home. The right answer depends on your growth stage, goals, and comfort with risk, so talk it through with your advisors.
 
-**Does the mortgage interest deduction change the math significantly?**
-Usually not as much as people expect. Since the standard deduction nearly doubled in 2017, many homeowners no longer benefit from itemizing mortgage interest unless their state, local, and other deductions push them past that threshold. Check [IRS Topic No. 505](https://www.irs.gov/taxtopics/tc505) and run your specific numbers before counting it as a deciding factor.
+**Does the mortgage interest deduction change the math?**
+It can, but not for everyone. Itemizing only helps when your total itemized deductions exceed the standard deduction, which increased under the 2017 tax law. Review [IRS Topic No. 505](https://www.irs.gov/taxtopics/tc505) and speak with your tax professional before treating it as a deciding factor.
 
 Buy-vs-rent is a personal decision, and it helps to have a thoughtful partner when your income runs through several sales channels with different payout timing. This article is general education, not financial, tax, or lending advice. If you'd like to talk through how a home purchase could fit with your seasonal cash flow, [get in touch with Berg Advisors](/contact-us) and our team will be glad to help.
 
