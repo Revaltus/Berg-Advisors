@@ -16,6 +16,9 @@ canonical_url: https://www.bergpartners.com/resources/do-the-math-behind-renting
 schema_markup: "FAQPage"
 answer_block: "Whether buying beats renting depends on your monthly carrying costs versus rent, the opportunity cost of your down payment invested elsewhere, and how long you'll stay in the home. For a $650,000 Newtown Square home versus a $3,200/month rental, buying runs about $1,870 more per month plus lost investment returns on the down payment, so the decision comes down to your time horizon and income stability, not market timing."
 ---
+
+*By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
+
 You've got a good Q4 behind you, a healthy cash cushion, and a Zillow tab open for a colonial in Newtown Square. The instinct is to ask, "Is now a good time to buy?" That's the wrong question. Mortgage rates move, home prices move, and nobody, including your realtor, can time either one reliably. The better question is whether buying makes sense on your actual financial statements, given how your e-commerce income actually behaves month to month. That's a math problem, not a market-timing problem, and it's one we walk through with clients constantly.
 
 Multi-channel sellers have a specific version of this decision. Revenue from Amazon, Shopify, and Walmart doesn't arrive evenly. Q4 might carry 40% of your annual profit, and January can look bleak in comparison. Lenders don't underwrite that way, and a mortgage payment doesn't care that your best month was November. Before you fall for a listing, [run the numbers](/resources/do-the-math-behind-renting-vs-buying-a-home-2) the way you'd evaluate a large inventory buy: what does this commit you to, and what does it cost you to hold that commitment for the next several years.
