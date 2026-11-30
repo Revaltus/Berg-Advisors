@@ -62,20 +62,6 @@ Timing is the key. Imagine an owner who buys a property, rents it casually for a
 
 For sellers weighing whether a second home should function as a lifestyle asset or a genuine income property, it's a great decision to talk through with your CPA before the first season begins.
 
-## Common Questions
-
-**What's the difference between a second home and an investment property for tax purposes?**
-A second home typically means your personal use exceeds the greater of 14 days or 10 percent of rental days, which limits your deductible losses. An investment property means personal use stays under that threshold, allowing fuller expense deductions and depreciation, but triggering passive activity loss rules if you're not materially participating.
-
-**Do I owe taxes if I rent my vacation home for two weeks a year?**
-No. Under the 14-day rule in [IRS Publication 527](https://www.irs.gov/publications/p527), if you rent the property for 14 days or fewer in a calendar year, that rental income is entirely tax-free and doesn't need to be reported, no matter how much you charged.
-
-**Can I deduct losses on a second home that offset my e-commerce business income?**
-Only if the property qualifies as a rental with personal use under the 14-day/10 percent threshold, and even then, passive activity loss rules generally cap how much of that loss offsets non-passive income like your Schedule C or S-corp profit in the current year.
-
-**Does buying a second home in another state affect my sales tax nexus?**
-Not directly, sales tax nexus is driven by business activity like inventory storage or employees, not personal property ownership. But if you start using the home for business purposes, such as storing inventory, that can change your nexus picture and deserves a separate conversation with your CPA.
-
 If you're considering a second home and want to talk through how personal use and rental use could fit with your e-commerce business, [reach out to Berg Advisors](/contact-us) and our team will walk through it with you.
 
 <!-- block: faq-accordion -->
