@@ -3,7 +3,6 @@ title: "Why Tax-Advantaged Planning Is the Real Defense Against Medical Debt"
 slug: why-tax-advantaged-planning-is-the-real-defense-against-medi
 date: 2026-09-22
 content_type: blog
-author: "Andrew C. Berg, CPA"
 excerpt: "An emergency fund covers timing, but HSAs, FSAs, and the itemized medical deduction are what actually lower the cost of a health crisis for e-commerce owners."
 image: hsa-medical-expense-planning-desk.jpg
 image_alt: "Small business owner reviewing medical bills and financial paperwork at a desk"
@@ -63,20 +62,6 @@ The sequence matters. Open and fund the HSA before the health event, not after, 
 This is also where a broader look at your cash position pays off. If subscription costs or underused software tools are quietly adding up each month, that money could be put toward an HSA instead. We've written before about how [subscription creep](/resources/take-back-control-of-subscription-creep) can add up when recurring charges go unreviewed, and the same discipline applies to your emergency reserves. If your reserve cash is sitting in a brokerage account, it's also worth revisiting how that money is [allocated across your portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it-2), since money you may need soon is often treated differently than long-term retirement savings. And if you're weighing whether to put a large medical bill on a rewards card while insurance sorts itself out, understand [how those rewards are actually taxed](/resources/business-credit-card-rewards-a-financial-strategy-for-busine-2) before you assume the points offset the interest.
 
 We build this kind of planning into the quarterly advisory conversations we have with e-commerce clients, because a medical event shouldn't be the first time you're thinking about your AGI, your HSA balance, or your deduction threshold. It should already be part of the plan.
-
-## Common Questions
-
-**Can I use my HSA for a family member's medical bills, not just my own?**
-Yes. HSA funds can cover qualified medical expenses for your spouse and any dependents you claim on your tax return, even if they aren't covered under your high-deductible health plan. Keep documentation showing the expense and the relationship, since that's what an auditor would ask for first.
-
-**How much should an e-commerce seller keep in a medical emergency fund versus an HSA?**
-A reasonable target is three to six months of personal living expenses in liquid savings, separate from your HSA. The HSA should be funded to the annual IRS limit if cash flow allows, since it's the only account offering both immediate tax savings and tax-free growth for future medical costs.
-
-**Does the 7.5% AGI threshold reset every year?**
-Yes, it applies to each tax year individually based on that year's adjusted gross income. This is why timing elective procedures, and knowing whether this year is a high-income or low-income year for your business, changes whether the itemized deduction is worth pursuing.
-
-**What happens to unused FSA funds at year-end?**
-Most plans require you to forfeit unused FSA balances, though some allow a grace period of up to 2.5 months or a limited carryover (check your specific plan document). Because of this, FSAs work best for predictable, budgeted expenses rather than as a general medical reserve.
 
 If a medical bill has already thrown off your cash flow, or you want a plan in place before it happens, [get in touch with our team](/contact-us) and we'll walk through the options for your HSA, deductions, and reserves with a business like yours in mind. This article is general information, not personalized tax advice.
 
