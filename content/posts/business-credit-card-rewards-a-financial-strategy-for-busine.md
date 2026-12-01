@@ -20,7 +20,7 @@ faq_block: [{"question":"Are business credit card rewards taxable?","answer":"Re
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
 
-Imagine a hypothetical Shopify and Amazon seller who pays for inventory, freight, ad spend, and packaging on a business card every month. Over a year, those everyday purchases can add up to meaningful rewards. It makes sense to plan for them. Rewards touch your cash flow, your tax return, and your bookkeeping all at once, and as your business grows, the card that fit you early on may deserve a fresh look.
+Imagine a Shopify and Amazon seller who pays for inventory, freight, ad spend, and packaging on a business card every month. Over a year, those everyday purchases can add up to meaningful rewards. It makes sense to plan for them. Rewards touch your cash flow, your tax return, and your bookkeeping all at once, and as your business grows, the card that fit you early on may deserve a fresh look.
 
 For multi-channel sellers juggling Amazon FBA fees, [Shopify subscriptions](/resources/take-back-control-of-subscription-creep-2), Meta and Google ad spend, and freight invoices, the spending categories are lopsided in ways a generic small-business credit card doesn't reward. Treating the card as a planning tool, not just a payment method, changes how much you actually keep.
 
