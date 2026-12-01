@@ -15,6 +15,7 @@ secondary_keywords: ["asset allocation strategy", "portfolio diversification", "
 canonical_url: https://www.bergpartners.com/resources/strategically-balancing-your-investment-portfolio-why-set-it
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio benefits from periodic review, not a one-time setup, because market movement and business concentration change your exposure over time. For e-commerce owners, property management companies, and family offices, it helps to coordinate allocation reviews with tax planning and to consider how much of your overall wealth is already tied to the business or properties. Our team does not manage investments, so pair these conversations with a licensed investment professional."
+faq_block: [{"question":"How often should I review my portfolio allocation?","answer":"Many planners suggest reviewing on a regular schedule, such as once a year, plus again after major cash events like a strong holiday season payout, a business valuation change, or a property sale. The right frequency depends on your goals and comfort with risk, so talk it through with your licensed investment professional."},{"question":"Does my e-commerce business count as part of my investment picture?","answer":"It can. Inventory, receivables, and brand value often represent a meaningful share of an owner's overall wealth, and that wealth is tied to consumer spending and marketplace trends. It's worth considering how your outside investments fit alongside the business. Our team can help you think through the tax and cash flow side."},{"question":"Can rebalancing affect my taxes?","answer":"Potentially. Selling appreciated positions in a taxable account may create capital gains, so timing matters. Talking with our team before you make changes helps you understand how a move could interact with your business income and estimated payments, so you and your investment professional face fewer surprises."},{"question":"Is a CPA the right person to talk to about asset allocation?","answer":"Our team doesn't manage investments or recommend specific trades. What we offer is the tax and cash flow context that helps you and your licensed investment professional make well-informed decisions together, ideally in one coordinated conversation rather than separate ones."},{"question":"Does this apply to property management companies and family offices?","answer":"Yes. Property management owners often hold much of their net worth in the properties and entities they operate, and family offices may have wealth spread across many entities, accounts, and investments. Consolidated financial reporting gives you and your investment professional a clearer view of your true exposure."},{"question":"What is concentration risk in a portfolio?","answer":"Concentration risk happens when one stock, sector, or asset class grows to represent a much larger share of your holdings than you intended. Business owners know the idea from selling on a single platform. The same dependency can show up in investments, which is why periodic rebalancing can help."},{"question":"Does Berg Advisors manage investments?","answer":"No. We provide accounting, tax, and advisory support, backed by more than 30 years of CPA experience. We're glad to act as a sounding board and coordinate with the investment professionals you already trust. This article is general education, not investment advice."}]
 ---
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
@@ -71,3 +72,27 @@ A steady rhythm helps you avoid the two ends of the spectrum: never revisiting y
 If you want a rough sense of what proactive planning like this costs on a fixed monthly basis, the [pricing calculator](/pricing-calculator) gives a ballpark before you ever get on a call.
 
 If you'd like to talk through how your investments and your business fit together from a tax and cash flow perspective, we'd love to hear from you. [Reach out through our contact page](/contact-us) and our team will walk through what a coordinated conversation could look like.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How often should I review my portfolio allocation?**
+A: Many planners suggest reviewing on a regular schedule, such as once a year, plus again after major cash events like a strong holiday season payout, a business valuation change, or a property sale. The right frequency depends on your goals and comfort with risk, so talk it through with your licensed investment professional.
+
+**Q: Does my e-commerce business count as part of my investment picture?**
+A: It can. Inventory, receivables, and brand value often represent a meaningful share of an owner's overall wealth, and that wealth is tied to consumer spending and marketplace trends. It's worth considering how your outside investments fit alongside the business. Our team can help you think through the tax and cash flow side.
+
+**Q: Can rebalancing affect my taxes?**
+A: Potentially. Selling appreciated positions in a taxable account may create capital gains, so timing matters. Talking with our team before you make changes helps you understand how a move could interact with your business income and estimated payments, so you and your investment professional face fewer surprises.
+
+**Q: Is a CPA the right person to talk to about asset allocation?**
+A: Our team doesn't manage investments or recommend specific trades. What we offer is the tax and cash flow context that helps you and your licensed investment professional make well-informed decisions together, ideally in one coordinated conversation rather than separate ones.
+
+**Q: Does this apply to property management companies and family offices?**
+A: Yes. Property management owners often hold much of their net worth in the properties and entities they operate, and family offices may have wealth spread across many entities, accounts, and investments. Consolidated financial reporting gives you and your investment professional a clearer view of your true exposure.
+
+**Q: What is concentration risk in a portfolio?**
+A: Concentration risk happens when one stock, sector, or asset class grows to represent a much larger share of your holdings than you intended. Business owners know the idea from selling on a single platform. The same dependency can show up in investments, which is why periodic rebalancing can help.
+
+**Q: Does Berg Advisors manage investments?**
+A: No. We provide accounting, tax, and advisory support, backed by more than 30 years of CPA experience. We're glad to act as a sounding board and coordinate with the investment professionals you already trust. This article is general education, not investment advice.
