@@ -70,20 +70,6 @@ The Federal Reserve's [Survey of Consumer Finances](https://www.federalreserve.g
 
 If you'd rather see this framework applied to a smaller, faster decision first, our post on [lease vs. buy for a car](/resources/auto-leasing-vs-buying-which-makes-more-sense-2) walks through the same capital-versus-carrying-cost logic on a scale that's easier to explore in an afternoon.
 
-## Common Questions
-
-**Is renting better than buying, financially?**
-It depends on how long you plan to stay and what your freed-up capital could do elsewhere. Buying often carries a higher monthly cost plus the opportunity cost of a down payment. With a shorter time horizon or uneven income, renting can make sense, though it builds no equity.
-
-**How much income history do lenders look at for e-commerce owners?**
-Requirements vary by lender, but many review an average of net business income across a couple of years of tax returns. Organized, accrual-based financials can help a lender understand your business more easily.
-
-**Should I use profits for a down payment or reinvest in the business?**
-Treat both as capital allocation questions. Consider what reinvesting in inventory or advertising could do for your business compared with the stability and equity of owning a home. The right answer depends on your growth stage, goals, and comfort with risk, so talk it through with your advisors.
-
-**Does the mortgage interest deduction change the math?**
-It can, but not for everyone. Itemizing only helps when your total itemized deductions exceed the standard deduction, which increased under the 2017 tax law. Review [IRS Topic No. 505](https://www.irs.gov/taxtopics/tc505) and speak with your tax professional before treating it as a deciding factor.
-
 Buy-vs-rent is a personal decision, and it helps to have a thoughtful partner when your income runs through several sales channels with different payout timing. This article is general education, not financial, tax, or lending advice. If you'd like to talk through how a home purchase could fit with your seasonal cash flow, [get in touch with Berg Advisors](/contact-us) and our team will be glad to help.
 
 <!-- block: faq-accordion -->
