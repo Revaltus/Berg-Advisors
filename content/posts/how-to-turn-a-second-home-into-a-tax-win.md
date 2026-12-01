@@ -64,7 +64,7 @@ Start logging intended personal use versus rental use before you sign anything. 
 
 If you already have multi-state sales tax nexus exposure, a second home in another state can add a wrinkle if you start using it for inventory storage or fulfillment. Our team is glad to walk through that with you.
 
-Like the [lease vs. buy decision on a vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense-2), the right answer depends on cash flow timing. It's also worth modeling alongside [renting versus buying your primary home](/resources/do-the-math-behind-renting-vs-buying-a-home).
+Like the [lease vs. buy decision on a vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense), the right answer depends on cash flow timing. It's also worth modeling alongside [renting versus buying your primary home](/resources/do-the-math-behind-renting-vs-buying-a-home).
 
 ## Getting the classification right from day one
 
