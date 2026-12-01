@@ -70,24 +70,4 @@ A steady rhythm helps you avoid the two ends of the spectrum: never revisiting y
 
 If you want a rough sense of what proactive planning like this costs on a fixed monthly basis, the [pricing calculator](/pricing-calculator) gives a ballpark before you ever get on a call.
 
-## Common Questions
-
-**How often should I review my portfolio allocation?**
-Many planners suggest a regular schedule, such as annually, plus a review after major cash events like a strong holiday season or a change in your business. The right frequency depends on your goals, so talk it through with your investment professional.
-
-**Does my e-commerce business count as part of my investment picture?**
-It can. Your business represents wealth tied to consumer spending and marketplace policies, so it's worth considering alongside your outside investments. Our team can help you think through how the business fits into your broader financial plan.
-
-**Can rebalancing affect my taxes?**
-Potentially. Selling appreciated positions in a taxable account may create capital gains. Talking with our team before making changes helps you understand how timing could interact with your business income and estimated payments.
-
-**Is a CPA the right person to talk to about asset allocation?**
-Our team doesn't manage investments or recommend specific trades. We do provide tax and cash flow context that can help you and your investment professional make well-informed decisions together.
-
-**Does this apply to property management companies and family offices?**
-Yes. Property management owners often have significant wealth tied to properties and entities, and family offices manage many accounts and entities at once. Our team can provide consolidated financial context so you and your investment professional see the full picture.
-
-**Does Berg Advisors manage investments?**
-No. We offer accounting, tax, and advisory support, and we're happy to coordinate with the investment professionals you already work with.
-
 If you'd like to talk through how your investments and your business fit together from a tax and cash flow perspective, we'd love to hear from you. [Reach out through our contact page](/contact-us) and our team will walk through what a coordinated conversation could look like.
