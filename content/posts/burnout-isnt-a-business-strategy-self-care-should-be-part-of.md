@@ -58,16 +58,6 @@ That kind of planning takes coordination between the owner and the accounting te
 
 The same logic applies outside e-commerce. A property management company juggling owner distributions across a dozen units, or a family office managing several entities at once, can benefit from the same approach: build review checkpoints into the calendar ahead of time so financial decisions are made thoughtfully. The niche changes, but the value of planning ahead stays the same.
 
-## Common Questions
-
-**Can burnout affect a business's financial decisions**? It can. Decision fatigue may make routine items like reorder points, sales tax deadlines, or pricing harder to keep up with, and small items can add up over time. Every business is different, so a CPA can review your specific situation.
-
-**What does a realistic self-care routine look like for a seasonal e-commerce owner**?It starts with protecting rest and time off even during Q4, and moving repetitive financial tasks like reconciliation and reporting off your plate well before peak season. The goal isn't fewer hours worked overall. It's fewer hours spent on tasks that don't require your judgment, so the hours that do get your full attention.
-
-**How does outsourcing bookkeeping actually reduce burnout**?Every hour spent manually matching Amazon, Shopify, and Etsy deposits is an hour not spent sleeping, planning, or running the business. Handing that reconciliation to a bookkeeping team with a fixed monthly fee removes a recurring stressor and gives you a clean, current view of cash without the manual labor.
-
-**When should an owner get financial help, before or after burnout hits**?Before. Once exhaustion sets in, the decisions that need the most clarity, like inventory reorders and sales tax remittance, get made with the least. Setting up quarterly advisory calls and a clear financial plan ahead of your busy season means fewer decisions get made under pressure in the first place.
-
 If your business has grown past the point where you can carry every financial decision alone, [get in touch](/contact-us) and we'll build a plan that protects both your margins and your ability to keep making good calls next quarter.
 
 <!-- block: faq-accordion -->

@@ -8,10 +8,10 @@ excerpt: "Volunteer hours aren't tax-deductible, but the mileage, supplies, and 
 image: volunteer-loading-donation-boxes.jpg
 image_alt: "A volunteer loading donation boxes into a car trunk outside a community center"
 tags: ["tax deductions", "charitable giving", "e-commerce tax planning"]
-meta_title: "Tax Deductions for Volunteering: What Really Counts"
-meta_description: "Volunteer hours aren't deductible, but related mileage, supplies, and donated inventory may be. Learn how to track it, especially for e-commerce sellers."
+meta_title: "Volunteer Tax Deductions for E-Commerce, Property & Family Offices"
+meta_description: "Volunteer hours aren't deductible, but mileage, supplies, and donated inventory may be. See how e-commerce sellers, property managers, and family offices can track it."
 target_keyword: "tax deductions for volunteering"
-secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage deduction", "unreimbursed volunteer expenses", "IRS rules on charitable donations"]
+secondary_keywords: ["volunteer expenses tax deductible", "charitable giving for property management companies", "family office charitable deductions", "charitable mileage deduction", "unreimbursed volunteer expenses", "IRS rules on charitable donations"]
 canonical_url: https://www.bergpartners.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "You can't deduct the value of your volunteer hours or professional services, but unreimbursed out-of-pocket costs like mileage, parking, supplies, and donated inventory may be deductible if you itemize and keep proper records, as described in IRS Publication 526. Confirm details with your tax professional."
@@ -20,7 +20,7 @@ faq_block: [{"question":"Can I deduct the value of professional services I donat
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
 
-Picture an e-commerce seller who sits on a nonprofit board, runs a donation drive through their storefront, or spends a Saturday each month [volunteering at a local food bank](/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c-2). Come tax season, a natural question is: can I deduct my time? The answer is no. The good news is that some of the costs around your giving may count, and a little tracking during the year makes tax time much smoother.
+Picture an e-commerce seller who sits on a nonprofit board, runs a donation drive through their storefront, or spends a Saturday each month [volunteering at a local food bank](/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c-2). The same questions come up for property management companies whose teams support local housing charities, and for family offices that coordinate giving across several family members and entities. Come tax season, a natural question is: can I deduct my time? The answer is no. The good news is that some of the costs around your giving may count, and a little tracking during the year makes tax time much smoother.
 
 For tax purposes, the IRS does not assign a value to your volunteer labor, no matter what you would charge if you billed for it. Imagine a graphic designer who donates many hours redesigning a nonprofit's logo. The value of that time is not deductible. But the mileage driven to meetings, the printer ink bought for flyers, and the parking paid downtown may be. Understanding that difference is where many deductions are found.
 
@@ -58,25 +58,13 @@ We tell clients to keep a simple running log, even a spreadsheet, noting the dat
 
 Volunteer deductions are itemized deductions, which means they only help if your total itemized deductions exceed the standard deduction. If you already itemize because of mortgage interest, state taxes, or larger charitable gifts, tracking these smaller volunteer costs can be worthwhile. If you usually take the standard deduction, the picture changes, and it may be worth a conversation about how your charitable giving fits your overall plan.
 
+For property management companies, volunteer mileage and supplies can get mixed in with property-level expenses, so keeping them separate matters. For family offices, charitable activity often spans multiple individuals and entities, which makes consistent records and clear ownership of each expense especially important.
+
 Questions like this can easily get lost between a January inventory reconciliation and a February sales tax filing, which is why our team builds quarterly advisory conversations into how we work with clients, so tax topics come up well before filing season. If you're also thinking about how nonprofit board work or donation strategy intersects with other financial decisions, like [balancing your investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it-2) or managing [subscription creep](/resources/take-back-control-of-subscription-creep) to free up more room for giving, those conversations tend to happen together.
 
 The IRS Charities & Nonprofits hub is also worth a look if you're on a board and want to confirm an organization's exempt status before you donate inventory or cash. You can find it at the [IRS Charities & Nonprofits Resource Hub](https://www.irs.gov/charities-non-profits).
 
-## Common Questions
-
-**Can I deduct the value of professional services I donate to a nonprofit?**
-No. The IRS explicitly disallows deducting the fair market value of your time or professional services, even if you'd normally bill $200 an hour for the same work. You can only deduct actual out-of-pocket costs tied to providing that service, like materials or mileage.
-
-**What's the mileage rate for volunteer driving in 2024?**
-The charitable mileage rate is 14 cents per mile, set by statute rather than adjusted annually like the business rate. You can also deduct actual gas and oil costs instead of using the flat rate, but you can't combine both methods for the same trip.
-
-**Do I need a receipt for every volunteer expense?**
-For any single contribution under $250, a reliable record like a mileage log or receipt is enough. Once a contribution reaches $250 or more, IRS Publication 526 requires a written acknowledgment from the organization before you file.
-
-**Can I deduct inventory I donate from my e-commerce business?**
-Generally yes, at the inventory's cost basis rather than its retail price. This is a common year-end move for sellers clearing slow-moving SKUs, but it needs to line up with how your books value that inventory, which is where accrual accounting matters.
-
-If you volunteer, sit on a nonprofit board, or you're weighing whether to donate excess inventory before year-end, [contact us](/contact-us) and our team will walk through what may apply to your situation.
+If you volunteer, sit on a nonprofit board, manage a property portfolio, oversee a family office, or you're weighing whether to donate excess inventory before year-end, [contact us](/contact-us) and our team will walk through what may apply to your situation.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions

@@ -73,20 +73,6 @@ This question isn't unique to online sellers. Property management companies ofte
 
 Weighing a purchase like this against your other capital priorities is the same discipline behind [balancing an investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it): every dollar committed to a car payment or a down payment is a dollar not available for inventory, ad spend, or a cash reserve. And if you're wondering whether a business asset qualifies for a deduction at all, the IRS rules can be quite specific, similar to the [narrow, specific rules around deducting a working dog](/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction) as a business expense. Vehicles have their own rules, but the same principle applies: deductions generally follow actual business use.
 
-## Common Questions
-
-**Can I deduct 100 percent of my car lease payments if I use it for my e-commerce business?**
-Generally, only the business-use percentage is deductible. If a vehicle is used partly for sourcing runs, deliveries, and shipping and partly for personal errands, only the business portion qualifies. Keep a mileage log, since the IRS expects documentation, not an estimate at tax time.
-
-**What's the Section 179 deduction limit for vans and heavy SUVs?**
-Heavier vehicles can qualify for a higher first-year deduction than lighter passenger cars, which are subject to luxury auto limits. The exact dollar caps adjust periodically, so check current figures in [IRS Publication 946](https://www.irs.gov/publications/p946) or confirm with your CPA before you sign.
-
-**Does leasing or buying help more with cash flow during Q4 inventory season?**
-Leasing typically preserves more cash upfront, since you're not covering a down payment or the full purchase price. For a seller pouring capital into inventory ahead of Black Friday and Cyber Monday, that difference can be the gap between a comfortable reserve and a tight one.
-
-**Should I use the standard mileage rate or actual expenses for my business vehicle?**
-It depends on your vehicle cost, financing structure, and mileage volume. The better method can differ based on vehicle cost, financing, and how much you drive. Running both calculations side by side with your CPA is the best way to see which fits your situation.
-
 Lease-vs-buy decisions rarely stay simple once inventory financing, sales tax nexus in new states, and Q4 cash flow all enter the picture at the same time. If you want a CPA to run the actual numbers against your books before you sign a dealership contract, [reach out to Berg Advisors](/contact-us) and we'll walk through it together.
 
 <!-- block: faq-accordion -->
