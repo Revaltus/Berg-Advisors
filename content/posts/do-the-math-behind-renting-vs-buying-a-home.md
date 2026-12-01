@@ -60,7 +60,7 @@ This is where organized books do double duty. Clear, accrual-based financials ca
 
 Cash used for a down payment is no longer available to invest or to reinvest in your business. That opportunity cost is real, and it's a piece many simple buy-vs-rent comparisons skip, because they focus on monthly payments rather than on what the capital could otherwise be doing.
 
-Home equity isn't liquid and doesn't pay dividends, but it has value too. It can act as steady, built-in savings, and it comes with a place to live attached. Whether that trade beats keeping the capital invested depends on your time horizon, your risk tolerance, and how the rest of your portfolio is allocated. We've written before about why a [balanced investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it-2) needs active management rather than a set-it-and-forget approach, and the same logic applies here: a home purchase is part of your broader financial picture, not a separate category of spending.
+Home equity isn't liquid and doesn't pay dividends, but it has value too. It can act as steady, built-in savings, and it comes with a place to live attached. Whether that trade beats keeping the capital invested depends on your time horizon, your risk tolerance, and how the rest of your portfolio is allocated. We've written before about why a balanced investment portfolio needs active management rather than a set-it-and-forget approach, and the same logic applies here: a home purchase is part of your broader financial picture, not a separate category of spending.
 
 ## The mortgage interest deduction: worth checking, not assuming
 
