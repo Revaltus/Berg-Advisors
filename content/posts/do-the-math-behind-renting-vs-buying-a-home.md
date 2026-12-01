@@ -68,7 +68,7 @@ It's common to assume the mortgage interest deduction tilts the math toward buyi
 
 The Federal Reserve's [Survey of Consumer Finances](https://www.federalreserve.gov/publications/files/scf20.pdf) shows a gap between the median net worth of homeowners and renters, but it doesn't isolate how much comes from home equity versus other saving and investing habits. Owning correlates with higher net worth, though that alone doesn't show that buying a particular home beats renting and investing the difference. That's a comparison worth making thoughtfully before you sign an offer.
 
-If you'd rather see this framework applied to a smaller, faster decision first, our post on [lease vs. buy for a car](/resources/auto-leasing-vs-buying-which-makes-more-sense-2) walks through the same capital-versus-carrying-cost logic on a scale that's easier to explore in an afternoon.
+If you'd rather see this framework applied to a smaller, faster decision first, our post on [lease vs. buy for a car](/resources/auto-leasing-vs-buying-which-makes-more-sense/) walks through the same capital-versus-carrying-cost logic on a scale that's easier to explore in an afternoon.
 
 Buy-vs-rent is a personal decision, and it helps to have a thoughtful partner when your income runs through several sales channels, multiple properties, or multiple entities with different payout timing. This article is general education, not financial, tax, or lending advice. If you'd like to talk through how a home purchase could fit with your cash flow, whether you run an e-commerce brand, a property management company, or a family office, [get in touch with Berg Advisors](/contact-us) and our team will be glad to help.
 
