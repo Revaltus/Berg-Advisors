@@ -22,7 +22,7 @@ faq_block: [{"question":"How much insurance coverage do I need as an e-commerce 
 
 If you sell across Amazon, Shopify, Walmart, and eBay, you've probably bought insurance the same way you buy inventory: react to a problem, then patch it. A supplier asks for proof of product liability coverage before signing a new PO. A 3PL requires a certificate of insurance before they'll store your pallets. A landlord for your office space asks for general liability limits you haven't seen before. Each policy gets bought on its own, and over time it's easy to end up with overlapping coverage while bigger exposures, like business equity, inventory in a third-party warehouse, and personal assets, get less attention.
 
-Insurance works best as a planning exercise, not a checklist. The helpful question isn't "what types of insurance should I have," it's "what am I actually exposed to, and how can I transfer that risk thoughtfully?" Once you frame it that way, coverage decisions get clearer.
+The same pattern shows up well beyond e-commerce. Property management companies often carry separate policies for each property or entity, and family offices may hold coverage across trusts, LLCs, and personal accounts with no consolidated view. Insurance works best as a planning exercise, not a checklist. The helpful question isn't "what types of insurance should I have," it's "what am I actually exposed to, and how can I transfer that risk thoughtfully?" Once you frame it that way, coverage decisions get clearer.
 
 ## Insurance is a planning exercise, not a shopping list
 
@@ -52,6 +52,15 @@ Inventory coverage is one of the easiest areas to overlook. Standard general lia
 
 Cyber liability is a newer area many sellers are still evaluating. If you run your own checkout on Shopify rather than routing entirely through a marketplace, you hold customer payment data, and a breach can trigger notification requirements in every state where affected customers live. A standalone cyber policy can help with costs such as forensic investigation, notification, and legal defense that general liability policies often don't address.
 
+## Property management companies and family offices
+
+The same risk-based approach applies when your assets sit in more than one entity.
+
+- **Property management companies:** Review general liability, property, and umbrella limits across every property and entity you manage, plus coverage tied to owner contracts and tenant-related claims. Clean, centralized records of income, expenses, and owner distributions make that review much easier.
+- **Family offices:** Map coverage to the full picture, including each entity, account, and investment, and to personal net worth for umbrella limits. Keeping personal and business funds separate supports the liability protection your entities are meant to provide.
+
+In both cases, a licensed insurance professional should recommend the specific policies and limits. Our team can help organize the financial information behind that conversation.
+
 ## Where coverage can overlap
 
 Coverage can drift out of step with a business in a few common ways. Multiple general liability policies may have been added for different marketplace requirements when one policy could meet them all. Disability or key-person coverage may have been sized to an earlier stage of the business. Product liability limits may not reflect the actual products being sold. These are natural results of a growing business, and a regular review keeps things aligned.
@@ -64,7 +73,7 @@ An insurance needs analysis starts with three inputs: your personal net worth, y
 
 Our team brings this same discipline to the rest of a growing e-commerce business's financial picture. If you've read our piece on [rebalancing an investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it), the logic is identical: protection decisions should track your actual financial position, reviewed on a schedule, not set once and forgotten. The same goes for [planning around unexpected medical costs](/resources/why-tax-advantaged-planning-is-the-real-defense-against-medi) or [long-term care expenses](/resources/long-term-care-how-you-can-financially-prepare-for-the-expen); insurance only earns its premium when it's sized to a real number.
 
-Our team can support this kind of annual review from the financial side, alongside a broader look at entity structure and multi-state exposure as a seller expands into new states. Coverage bought one vendor requirement at a time can drift from the business as it grows, and a regular check-in keeps it current. If your subscription and software spend has grown the same way, our guide on [subscription creep](/resources/take-back-control-of-subscription-creep) walks through a similar annual cleanup. Berg Advisors is not an insurance agency, so we recommend working with a licensed insurance professional for specific coverage decisions.
+Our team can support this kind of annual review from the financial side for e-commerce sellers, property management companies, and family offices, alongside a broader look at entity structure and multi-state exposure as a seller expands into new states. Coverage bought one vendor requirement at a time can drift from the business as it grows, and a regular check-in keeps it current. If your subscription and software spend has grown the same way, our guide on [subscription creep](/resources/take-back-control-of-subscription-creep) walks through a similar annual cleanup. Berg Advisors is not an insurance agency, so we recommend working with a licensed insurance professional for specific coverage decisions.
 
 ## Common Questions
 
