@@ -1,15 +1,15 @@
 ---
-title: "How Much Insurance Coverage Do You Need? A Risk-Based Approach for E-Commerce Sellers"
+title: "How Much Insurance Coverage Do You Need? A Risk-Based Approach for E-Commerce, Property Management, and Family Offices"
 slug: insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 date: 2026-09-22
 content_type: blog
 author: "Andrew C. Berg, CPA"
-excerpt: "Insurance shouldn't be a checklist bought one vendor requirement at a time. See how to size coverage to your actual net worth, inventory value, and multi-channel exposure."
+excerpt: "Insurance shouldn't be a checklist bought one vendor requirement at a time. See how to size coverage to your actual net worth, inventory value, and exposure across channels, properties, and entities."
 image: warehouse-inventory-shelves-review.jpg
 image_alt: "Warehouse worker reviewing stacked inventory shelves used for calculating insurance coverage needs"
 tags: ["insurance planning", "risk management", "e-commerce finance"]
-meta_title: "How Much Insurance Coverage Do You Need? E-Commerce Guide"
-meta_description: "Learn how to calculate how much insurance coverage you need based on net worth, inventory value, and marketplace requirements for multi-channel e-commerce sellers."
+meta_title: "How Much Insurance Coverage Do You Need? A Risk-Based Guide"
+meta_description: "Learn how much insurance coverage you need based on net worth, inventory value, and contract requirements, for e-commerce sellers, property managers, and family offices."
 target_keyword: "how much insurance coverage do you need"
 secondary_keywords: ["types of insurance for financial protection", "business insurance coverage checklist", "insurance needs analysis", "personal risk management planning", "how much insurance coverage do you need for multi-channel e-commerce"]
 canonical_url: https://www.bergpartners.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
