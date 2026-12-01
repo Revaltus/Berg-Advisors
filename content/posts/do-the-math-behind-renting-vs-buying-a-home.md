@@ -20,9 +20,9 @@ faq_block: [{"question":"Is renting better than buying, financially?","answer":"
 
 *By Berg Advisors - CPA firm providing accounting, tax, and advisory services to e-commerce, property management companies, and family offices nationwide*
 
-Picture a strong fourth quarter, a healthy cash cushion, and a listing tab left open for a colonial you love. It's natural to wonder, "Is now a good time to buy?" Mortgage rates and home prices both move, and timing them reliably is hard for anyone. A more helpful question is how buying fits with your financial statements and the way your e-commerce income behaves month to month. That's a planning exercise, and it's one our team enjoys walking through with business owners.
+Picture a strong fourth quarter, a healthy cash cushion, and a listing tab left open for a colonial you love. It's natural to wonder, "Is now a good time to buy?" Mortgage rates and home prices both move, and timing them reliably is hard for anyone. A more helpful question is how buying fits with your financial statements and the way your income behaves month to month, whether it comes from online sales, rental properties, or family entities. That's a planning exercise, and it's one our team enjoys walking through with business owners.
 
-Multi-channel sellers face a particular version of this decision. Revenue from Amazon, Shopify, and Walmart often arrives unevenly, with a busy peak season and quieter months after. A mortgage payment arrives every month regardless of the season. Before you commit, [run the numbers](/resources/do-the-math-behind-renting-vs-buying-a-home-2) the way you'd evaluate a large inventory purchase: what does this commit you to, and what does it take to hold that commitment over the next several years?
+Business owners with variable income face a particular version of this decision. Multi-channel sellers often see revenue from Amazon, Shopify, and Walmart arrive unevenly, with a busy peak season and quieter months after. Property management company owners may see income shift with vacancies and turnover, and family office principals may rely on distributions from several entities on different schedules. A mortgage payment arrives every month regardless. Before you commit, [run the numbers](/resources/do-the-math-behind-renting-vs-buying-a-home-2) the way you'd evaluate a large inventory purchase: what does this commit you to, and what does it take to hold that commitment over the next several years?
 
 ## Treat this like a capital allocation decision, not a lifestyle one
 
@@ -70,7 +70,7 @@ The Federal Reserve's [Survey of Consumer Finances](https://www.federalreserve.g
 
 If you'd rather see this framework applied to a smaller, faster decision first, our post on [lease vs. buy for a car](/resources/auto-leasing-vs-buying-which-makes-more-sense-2) walks through the same capital-versus-carrying-cost logic on a scale that's easier to explore in an afternoon.
 
-Buy-vs-rent is a personal decision, and it helps to have a thoughtful partner when your income runs through several sales channels with different payout timing. This article is general education, not financial, tax, or lending advice. If you'd like to talk through how a home purchase could fit with your seasonal cash flow, [get in touch with Berg Advisors](/contact-us) and our team will be glad to help.
+Buy-vs-rent is a personal decision, and it helps to have a thoughtful partner when your income runs through several sales channels, multiple properties, or multiple entities with different payout timing. This article is general education, not financial, tax, or lending advice. If you'd like to talk through how a home purchase could fit with your cash flow, whether you run an e-commerce brand, a property management company, or a family office, [get in touch with Berg Advisors](/contact-us) and our team will be glad to help.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
