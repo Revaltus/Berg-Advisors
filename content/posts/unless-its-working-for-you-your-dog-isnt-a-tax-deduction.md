@@ -22,7 +22,7 @@ faq_block: [{"question":"Can I deduct my dog if it appears in my Amazon or Shopi
 
 Picture a home-goods seller across Amazon, Shopify, and Walmart who keeps a German Shepherd guarding overflow inventory in a rented warehouse, plus a golden retriever at home. It's a hypothetical, but a fair question: could either dog be a write-off? It's a thoughtful thing to ask, especially for multi-channel sellers who store inventory outside their homes and want to understand where the line sits. The same question comes up for property management companies and family offices, which is why we've written this with all three in mind.
 
-The short answer: [your dog is a deduction only if it's actually working for the business](/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction-2), not just keeping you company while you pack orders. Companionship during a busy Q4 matters to you, but the IRS looks at whether the expense is ordinary and necessary for producing income, per [IRS Publication 535](https://www.irs.gov/publications/p535). Everything below comes down to that one test.
+The short answer: your dog is a deduction only if it's actually working for the business, not just keeping you company while you pack orders. Companionship during a busy Q4 matters to you, but the IRS looks at whether the expense is ordinary and necessary for producing income, per [IRS Publication 535](https://www.irs.gov/publications/p535). Everything below comes down to that one test.
 
 ## Why the family dog doesn't make the cut
 
@@ -79,7 +79,7 @@ Property management companies and family offices add another wrinkle: income and
 
 For sellers running inventory across multiple states and platforms, good records bring peace of mind. If you're already managing multi-state sales tax nexus on top of daily operations, it helps to have every deduction well supported.
 
-This article is general information, not tax advice. If you're not sure which side of this line your situation falls on, or you want a second opinion before you claim it, tell us the specifics and we'll walk through it together. [Reach out through our contact page](/contact-us) and, if you're weighing this alongside your broader monthly accounting costs, our [pricing calculator](/pricing-calculator) can give you a ballpark before we talk.
+This article is general information, not tax advice. If you're not sure which side of this line your situation falls on, or you want a second opinion before you claim it, [reach out through our contact page](/contact-us). 
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
