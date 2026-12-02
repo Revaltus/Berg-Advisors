@@ -48,7 +48,7 @@ These tools are valuable when they're being used. The opportunity is simply to r
 
 ## Building recurring expense reviews into your monthly close
 
-A [subscription audit works best](/resources/take-back-control-of-subscription-creep-2) when it's a regular habit rather than a once-a-year project. It should be part of the same discipline you'd apply to any other recurring cost, reviewed on the same rhythm as your bank reconciliations. When our team handles monthly bookkeeping and close for e-commerce clients, we flag new recurring vendors as they appear in the bank feed and check in to confirm they were intentional. It's a simple, friendly step that keeps surprises to a minimum.
+A subscription audit works best when it's a regular habit rather than a once-a-year project. It should be part of the same discipline you'd apply to any other recurring cost, reviewed on the same rhythm as your bank reconciliations. When our team handles monthly bookkeeping and close for e-commerce clients, we flag new recurring vendors as they appear in the bank feed and check in to confirm they were intentional. It's a simple, friendly step that keeps surprises to a minimum.
 
 How you categorize a subscription matters too. Recurring software costs are sometimes grouped into a general "office expense" category rather than broken out by function. For businesses moving from cash-basis to accrual accounting, for example to prepare GAAP financials for a bank or investor, more detailed categories can make it easier to see which tools support the business. Our team is always happy to talk through what categorization fits your situation.
 
