@@ -33,7 +33,7 @@ Sales tax nexus questions can be a matter of bandwidth rather than knowledge. Pi
 
 ## Owners equate exhaustion with commitment, and the math says otherwise
 
-Many dedicated owners feel that working to exhaustion is simply part of the job. That's an understandable instinct, and it comes from caring deeply about the business. Rest isn't the opposite of commitment, though. It's [the maintenance cost of the asset](/resources/burnout-isnt-a-business-strategy-self-care-should-be-part-of-2) making every other decision. A founder who protects regular time off and sleep during Q4 is protecting the same judgment that prices SKUs, negotiates with suppliers, and decides which channel gets next quarter's ad budget.
+Many dedicated owners feel that working to exhaustion is simply part of the job. That's an understandable instinct, and it comes from caring deeply about the business. Rest isn't the opposite of commitment, though. It's the maintenance cost of the asset making every other decision. A founder who protects regular time off and sleep during Q4 is protecting the same judgment that prices SKUs, negotiates with suppliers, and decides which channel gets next quarter's ad budget.
 
 The [SBA's guidance on managing a business](https://www.sba.gov/business-guide/manage-your-business) points to the same conclusion from a different angle: sustainable operations depend on systems, delegation, and ongoing evaluation, not on one person's ability to grind through every task personally. A business that depends entirely on one person's stamina has a single point of reliance, a lens owners often apply to suppliers and leases and can apply to their own workload too.
 
@@ -46,7 +46,6 @@ A few concrete moves change the math:
 - Move monthly bookkeeping and reconciliation off your desk entirely, so channel-by-channel revenue matching happens without your involvement.
 - Put quarterly advisory calls on the calendar before Q4 starts, not during it, so cash flow and inventory decisions get made with a clear head instead of a panicked one.
 - Review recurring software costs on a regular schedule. Keeping an eye on [subscription creep](/resources/take-back-control-of-subscription-creep) can free up both margin and attention.
-- Know your monthly accounting cost in advance. A fixed monthly fee, which you can explore with our [pricing calculator](/pricing-calculator), removes one unpredictable item from a busy season.
 
 None of this is about working less for its own sake. It's about making sure the person still making the calls in December is making them with enough sleep and enough information to get them right.
 

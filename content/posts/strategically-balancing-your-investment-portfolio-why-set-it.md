@@ -69,8 +69,6 @@ If your bookkeeping already runs on a monthly close and regular advisory convers
 
 A steady rhythm helps you avoid the two ends of the spectrum: never revisiting your allocation, or reacting to every short-term market swing. Your real job is running the company, and a simple routine keeps the investment side from taking over your calendar.
 
-If you want a rough sense of what proactive planning like this costs on a fixed monthly basis, the [pricing calculator](/pricing-calculator) gives a ballpark before you ever get on a call.
-
 If you'd like to talk through how your investments and your business fit together from a tax and cash flow perspective, we'd love to hear from you. [Reach out through our contact page](/contact-us) and our team will walk through what a coordinated conversation could look like.
 
 <!-- block: faq-accordion -->

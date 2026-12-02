@@ -27,7 +27,7 @@ The same day-counting logic matters just as much if you run a property managemen
 
 ## The 14-day rule that decides everything
 
-The IRS uses a bright-line test to [classify a second home](/resources/how-to-turn-a-second-home-into-a-tax-win-2), and it comes down to two counts: personal-use days and rental days. Under [IRS Publication 527](https://www.irs.gov/publications/p527), if you rent the property for 14 days or fewer during the year, the rental income is generally excluded and not reported. It's commonly called the "Augusta rule."
+The IRS uses a bright-line test to classify a second home, and it comes down to two counts: personal-use days and rental days. Under [IRS Publication 527](https://www.irs.gov/publications/p527), if you rent the property for 14 days or fewer during the year, the rental income is generally excluded and not reported. It's commonly called the "Augusta rule."
 
 Beyond 14 days, the rental is reported on Schedule E, and a second test compares your personal use. Under [IRS Tax Topic 415](https://www.irs.gov/taxtopics/tc415), personal use above the greater of 14 days or a threshold tied to fair-market rental days makes it a personal residence with rental use, which generally limits rental losses. Below that, it's an investment property, which may allow fuller deductions and depreciation, with passive activity loss rules in play.
 
@@ -64,7 +64,7 @@ Start logging intended personal use versus rental use before you sign anything. 
 
 If you already have multi-state sales tax nexus exposure, a second home in another state can add a wrinkle if you start using it for inventory storage or fulfillment. Our team is glad to walk through that with you.
 
-Like the [lease vs. buy decision on a vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense-2), the right answer depends on cash flow timing. It's also worth modeling alongside [renting versus buying your primary home](/resources/do-the-math-behind-renting-vs-buying-a-home).
+Like the [lease vs. buy decision on a vehicle](/resources/auto-leasing-vs-buying-which-makes-more-sense), the right answer depends on cash flow timing. It's also worth modeling alongside [renting versus buying your primary home](/resources/do-the-math-behind-renting-vs-buying-a-home).
 
 ## Getting the classification right from day one
 

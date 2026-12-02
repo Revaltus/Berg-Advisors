@@ -48,7 +48,7 @@ These tools are valuable when they're being used. The opportunity is simply to r
 
 ## Building recurring expense reviews into your monthly close
 
-A [subscription audit works best](/resources/take-back-control-of-subscription-creep-2) when it's a regular habit rather than a once-a-year project. It should be part of the same discipline you'd apply to any other recurring cost, reviewed on the same rhythm as your bank reconciliations. When our team handles monthly bookkeeping and close for e-commerce clients, we flag new recurring vendors as they appear in the bank feed and check in to confirm they were intentional. It's a simple, friendly step that keeps surprises to a minimum.
+A subscription audit works best when it's a regular habit rather than a once-a-year project. It should be part of the same discipline you'd apply to any other recurring cost, reviewed on the same rhythm as your bank reconciliations. When our team handles monthly bookkeeping and close for e-commerce clients, we flag new recurring vendors as they appear in the bank feed and check in to confirm they were intentional. It's a simple, friendly step that keeps surprises to a minimum.
 
 How you categorize a subscription matters too. Recurring software costs are sometimes grouped into a general "office expense" category rather than broken out by function. For businesses moving from cash-basis to accrual accounting, for example to prepare GAAP financials for a bank or investor, more detailed categories can make it easier to see which tools support the business. Our team is always happy to talk through what categorization fits your situation.
 
@@ -63,9 +63,7 @@ Monthly flagging catches new charges. A quarterly review catches the ones that h
 - Ask each owner one question: what would break if we canceled this tomorrow?
 - Consider canceling or downgrading anything without a clear answer, and look at whether annual pricing makes sense for tools you plan to keep.
 
-This is the same discipline that applies to [rebalancing an investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it-2) instead of leaving it on autopilot. Set-and-forget feels efficient, but regular check-ins keep your spending aligned with your goals, and subscriptions are no different. We build this review into the quarterly advisory conversations we have with clients. If you'd like to see how our fixed monthly fee approach works, the [pricing calculator](/pricing-calculator) is a helpful starting point before any conversation happens.
-
-The same habit works at home too. Reviewing recurring payments is a common part of personal budgeting, and the AICPA-CIMA's [personal financial planning resources](https://www.aicpa-cima.com/resources/landing/personal-financial-planning) are a good place to start.
+This is the same discipline that applies to [rebalancing an investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it) instead of leaving it on autopilot. Set-and-forget feels efficient, but regular check-ins keep your spending aligned with your goals, and subscriptions are no different. We build this review into the quarterly advisory conversations we have with clients. The same habit works at home too. Reviewing recurring payments is a common part of personal budgeting, and the AICPA-CIMA's [personal financial planning resources](https://www.aicpa-cima.com/resources/landing/personal-financial-planning) are a good place to start.
 
 Whether you're a multi-channel seller, a property management company, or a family office, the habit is the same: one clear view of what's recurring, who owns it, and why it stays. For property managers, that can mean tying each tool to the properties or entities it serves. For family offices, it can mean seeing every subscription across entities and accounts in one place.
 
