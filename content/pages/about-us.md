@@ -87,6 +87,7 @@ Founder & Managing Partner
 
 ### Megan M. Murray
 photo: Megan-Murray_tghxvv.webp
+link: /about-us/megan-m-murray
 Partner
 
 ### Joshua Beaugrand, CPA
@@ -96,6 +97,7 @@ Partner
 
 ### Lindsey Coburn, CPA
 photo: lindsey-coburn_n9lzzi.webp
+link: /about-us/lindsey-coburn
 Director of Client Services
 
 ### Veil Velarde, CPA

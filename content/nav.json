@@ -62,6 +62,16 @@
           "label": "Julia Lindner",
           "url": "/about-us/julia-lindner",
           "sideNavOnly": true
+        },
+        {
+          "label": "Megan M. Murray",
+          "url": "/about-us/megan-m-murray",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Lindsey Coburn, CPA",
+          "url": "/about-us/lindsey-coburn",
+          "sideNavOnly": true
         }
       ]
     },
