@@ -47,6 +47,21 @@
         {
           "label": "Careers",
           "url": "/about-us/careers"
+        },
+        {
+          "label": "Andrew C. Berg, CPA",
+          "url": "/about-us/andrew-c-berg",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Joshua Beaugrand, CPA",
+          "url": "/about-us/joshua-beaugrand",
+          "sideNavOnly": true
+        },
+        {
+          "label": "Julia Lindner",
+          "url": "/about-us/julia-lindner",
+          "sideNavOnly": true
         }
       ]
     },

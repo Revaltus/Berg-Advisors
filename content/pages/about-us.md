@@ -77,6 +77,76 @@ A: Berg Advisors focuses on three niches: multi-channel e-commerce (Amazon, Shop
 **Q: How is Berg Advisors different from a typical CPA firm?**
 A: Berg Advisors charges flat monthly fees instead of hourly billing, builds a written mutual success plan for every client, and holds quarterly strategy calls rather than waiting for an annual filing conversation. 
 
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
+
+### Andrew C. Berg, CPA
+photo: andrew-berg.webp
+link: /about-us/andrew-c-berg
+Founder & Managing Partner
+
+### Megan M. Murray
+photo: Megan-Murray_tghxvv.webp
+Partner
+
+### Joshua Beaugrand, CPA
+photo: joshua-beaugrand-cpa-berg-advisors.webp
+link: /about-us/joshua-beaugrand
+Partner
+
+### Lindsey Coburn, CPA
+photo: lindsey-coburn_n9lzzi.webp
+Director of Client Services
+
+### Veil Velarde, CPA
+photo: Veil-Velarde_lq0pfx.webp
+Director of Outsourced Accounting
+
+### Michael Laudazio
+photo: michael-laudazio_lq5p2y.webp
+Director of Compliance/Tax
+
+### Julia Lindner, EA
+photo: julia-linder-cpa-berg-advisors.webp
+link: /about-us/julia-lindner
+Senior Accountant
+
+### Karl Louie Hipolito
+photo: karl-louie-hipolito_uauszt.webp
+Senior Accountant
+
+### Jennifer A. Thew
+photo: Jennifer-Thew_j3kk1z.webp
+Outsource Accounting Specialist
+
+### Vanessa Dingal
+photo: vanessa-dingal_xb1z6t.webp
+Senior Accountant
+
+### Maridele Dela Cruz, CPA
+photo: maridele-dela-cruz_euodd8.webp
+Senior Accountant
+
+### Gaeb Gonzales
+photo: Gaeb-Gonzales_fnx9zy.webp
+Senior Accountant
+
+### Leinell Sta. Mara
+photo: leinel-img.jpg
+Senior Accountant
+
+### Nathaniel Banag
+photo: Nathaniel-Banag-img.jpg
+Administrator/Bookkeeper
+
+### Bevin Sager
+photo: Bevin-Sager-img.webp
+Senior Accountant / On-boarding Coordinator
+
+### Austin Thul
+photo: Austin-Thul-img.webp
+Compliance/ Tax Associate
+
 <!-- block: cta-banner | variant: image-bg | image: newtown-square-office-handshake.jpg | alt: "Advisor shaking hands with a client in a bright office" | query: "advisor client handshake office meeting" -->
 ## Let's talk about how we can help
 
