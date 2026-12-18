@@ -4,3 +4,54 @@
 # Lines starting with # are ignored by the Next.js redirect loader.
 old_url,new_url,status_code,reason
 /resources/contact-us,/contact-us,301,Relocated via AI
+
+# WordPress blog import (2026-12-18): old bergpartners.com post URLs -> /resources/<slug>
+/blog-quick-reads,/resources/blog-quick-reads,301,Old WordPress blog index
+/blog-quick-reads/:page,/resources/blog-quick-reads,301,Old WordPress blog index pages
+/tag/:tag,/resources,301,Old WordPress tag archives
+/category/:cat,/resources,301,Old WordPress category archives
+/ecommerce-tax-preparation-filing-guide-online,/resources/ecommerce-tax-preparation-filing-guide-online,301,Old WordPress post URL
+/ecommerce-inventory-accounting-cogs-cash-flow,/resources/ecommerce-inventory-accounting-cogs-cash-flow,301,Old WordPress post URL
+/small-business-financial-management-guide,/resources/small-business-financial-management-guide,301,Old WordPress post URL
+/ecommerce-financial-management-guide,/resources/ecommerce-financial-management-guide,301,Old WordPress post URL
+/us-ecommerce-tax-mistakes,/resources/us-ecommerce-tax-mistakes,301,Old WordPress post URL
+/ecommerce-accounting-software-setup-usa,/resources/ecommerce-accounting-software-setup-usa,301,Old WordPress post URL
+/why-online-sellers-need-ecommerce-bookkeeping,/resources/why-online-sellers-need-ecommerce-bookkeeping,301,Old WordPress post URL
+/small-business-accounting-outsourcing-guide,/resources/small-business-accounting-outsourcing-guide,301,Old WordPress post URL
+/ecommerce-accounting-multichannel-guide,/resources/ecommerce-accounting-multichannel-guide,301,Old WordPress post URL
+/how-to-calculate-amazon-profit,/resources/how-to-calculate-amazon-profit,301,Old WordPress post URL
+/ecommerce-accounting-san-diego,/resources/ecommerce-accounting-san-diego,301,Old WordPress post URL
+/ecommerce-bookkeeping-cost-online-sellers,/resources/ecommerce-bookkeeping-cost-online-sellers,301,Old WordPress post URL
+/solopreneur-tax-planning-strategies,/resources/solopreneur-tax-planning-strategies,301,Old WordPress post URL
+/why-you-need-ecommerce-accounting-services,/resources/why-you-need-ecommerce-accounting-services,301,Old WordPress post URL
+/outsourcing-accounting-services-for-small-business-growth,/resources/outsourcing-accounting-services-for-small-business-growth,301,Old WordPress post URL
+/ecommerce-accounting-software-benefits,/resources/ecommerce-accounting-software-benefits,301,Old WordPress post URL
+/mistakes-to-avoid-when-choosing-a-bookkeeper-in-montgomery,/resources/mistakes-to-avoid-when-choosing-a-bookkeeper-in-montgomery,301,Old WordPress post URL
+/accounting-services-quickbooks-how-they-help-small-businesses-grow,/resources/accounting-services-quickbooks-how-they-help-small-businesses-grow,301,Old WordPress post URL
+/business-financial-advisor-better-financial-decisions,/resources/business-financial-advisor-better-financial-decisions,301,Old WordPress post URL
+/the-benefits-of-professional-account-services-for-small-businesses,/resources/the-benefits-of-professional-account-services-for-small-businesses,301,Old WordPress post URL
+/why-bookkeeping-for-a-small-business-is-important-for-growth,/resources/why-bookkeeping-for-a-small-business-is-important-for-growth,301,Old WordPress post URL
+/how-ecommerce-bookkeeping-services-help-increase-profitability,/resources/how-ecommerce-bookkeeping-services-help-increase-profitability,301,Old WordPress post URL
+/essential-guide-to-accounting-for-e-commerce-business,/resources/essential-guide-to-accounting-for-e-commerce-business,301,Old WordPress post URL
+/ecommerce-bookkeeping-service-providers-in-usa,/resources/ecommerce-bookkeeping-service-providers-in-usa,301,Old WordPress post URL
+/7-costly-bookkeeping-mistakes-amazon-sellers-keep-making,/resources/7-costly-bookkeeping-mistakes-amazon-sellers-keep-making,301,Old WordPress post URL
+/accounting-software-for-small-business-complete-guide,/resources/accounting-software-for-small-business-complete-guide,301,Old WordPress post URL
+/outsourcing-accounting-small-business-growth-advantage,/resources/outsourcing-accounting-small-business-growth-advantage,301,Old WordPress post URL
+/top-5-bookkeeping-services-montgomery-county,/resources/top-5-bookkeeping-services-montgomery-county,301,Old WordPress post URL
+/top-small-business-accountant-montgomery-county,/resources/top-small-business-accountant-montgomery-county,301,Old WordPress post URL
+/how-to-select-the-right-solution-for-growth-with-the-best-bookkeeping-packages-for-small-business,/resources/how-to-select-the-right-solution-for-growth-with-the-best-bookkeeping-packages-for-small-business,301,Old WordPress post URL
+/accounting-firms-in-pennsylvania,/resources/accounting-firms-in-pennsylvania,301,Old WordPress post URL
+/finding-financial-advisors-montgomery-guide,/resources/finding-financial-advisors-montgomery-guide,301,Old WordPress post URL
+/e-commerce-accounting-financial-management,/resources/e-commerce-accounting-financial-management,301,Old WordPress post URL
+/why-outsourcing-to-berg-partners-makes-sense,/resources/why-outsourcing-to-berg-partners-makes-sense,301,Old WordPress post URL
+/medical-practice-accounting-tips-doctors,/resources/medical-practice-accounting-tips-doctors,301,Old WordPress post URL
+/7-tips-for-accessing-affordable-capital-in-2025,/resources/7-tips-for-accessing-affordable-capital-in-2025,301,Old WordPress post URL
+/are-you-attracting-the-right-employees-4-perks-to-start-offering-today,/resources/are-you-attracting-the-right-employees-4-perks-to-start-offering-today,301,Old WordPress post URL
+/your-launch-list-for-e-commerce-business-success,/resources/your-launch-list-for-e-commerce-business-success,301,Old WordPress post URL
+/protecting-your-personal-and-business-data-essential-security-tips-from-your-trusted-advisor,/resources/protecting-your-personal-and-business-data-essential-security-tips-from-your-trusted-advisor,301,Old WordPress post URL
+/get-ready-for-tax-season-an-end-of-year-checklist-for-smooth-w-2-and-1099-processing-in-january,/resources/get-ready-for-tax-season-an-end-of-year-checklist-for-smooth-w-2-and-1099-processing-in-january,301,Old WordPress post URL
+/maximizing-your-charitable-donations-before-year-end-a-tax-savvy-guide,/resources/maximizing-your-charitable-donations-before-year-end-a-tax-savvy-guide,301,Old WordPress post URL
+/what-you-need-to-know-about-capitalization-and-depreciation-of-business-assets,/resources/what-you-need-to-know-about-capitalization-and-depreciation-of-business-assets,301,Old WordPress post URL
+/navigating-burnout-strategies-for-a-healthier-you,/resources/navigating-burnout-strategies-for-a-healthier-you,301,Old WordPress post URL
+/12-ways-to-incorporate-the-human-touch-in-ai,/resources/12-ways-to-incorporate-the-human-touch-in-ai,301,Old WordPress post URL
+/10-cybersecurity-actions-you-can-take-before-lunch,/resources/10-cybersecurity-actions-you-can-take-before-lunch,301,Old WordPress post URL
