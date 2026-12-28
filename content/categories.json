@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-2c2e9a",
+      "name": "Multi-channel E-commerce",
+      "slug": "multi-channel-e-commerce"
+    },
+    {
+      "id": "c-75ffad",
+      "name": "Family Offices",
+      "slug": "family-offices"
+    },
+    {
+      "id": "c-c80ee9",
+      "name": "Property Management Companies",
+      "slug": "property-management-companies"
+    }
+  ]
+}
